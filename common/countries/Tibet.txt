@@ -1,0 +1,101 @@
+ck2_converter_generated = yes
+graphical_culture = africangfx
+color = { 177 207 205 }
+revolutionary_colors = { 10 0 10 }
+historical_idea_groups = {
+	religious_ideas
+	offensive_ideas
+	trade_ideas
+	defensive_ideas
+	economic_ideas
+	spy_ideas
+	diplomatic_ideas
+	administrative_ideas
+}
+historical_units = {
+	asian_arquebusier
+	asian_charge_cavalry
+	asian_mass_infantry
+	asian_musketeer
+	east_asian_spearmen
+	eastern_bow
+	reformed_asian_cavalry
+	reformed_asian_musketeer
+}
+monarch_names = {
+	"Abubakar #1" = 10
+	"Bahir #0" = 0
+	"Biyu #0" = 0
+	"Bunama #1" = 10
+	"Chakna #1" = 10
+	"Demba #0" = 0
+	"Fadima #0" = -1
+	"Gunggyal #1" = 10
+	"Gungsrong Gungtsen #1" = 10
+	"Gyaltore #1" = 10
+	"Lha Balpo #1" = 10
+	"Maghan #1" = 10
+	"Manding-Bory #0" = 0
+	"Mangnyen #2" = 10
+	"Mangsong Mangtsen #1" = 10
+	"Mari-Djata #0" = 0
+	"Me Agtsom #1" = 10
+	"Mutri #6" = 10
+	"Nafissa #0" = -1
+	"Namandjé #0" = -1
+	"Nyawela #0" = -1
+	"Saaman #0" = -1
+	"Sai'ou #0" = -1
+	"Shahrbano #0" = -1
+	"Shahzadah #0" = -1
+	"Shameem #0" = -1
+	"Shamir #0" = 0
+	"Siptri #3" = 10
+	"Song Detsen #1" = 10
+	"Songtsen Gampo #1" = 10
+	"Soumaba #1" = 10
+	"Takoi #1" = 10
+	"Taktsab #1" = 10
+	"Talib #0" = 0
+	"Thrimalö #1" = -1
+	"Tridu Songtsen #1" = 10
+	"Trinring #2" = 10
+	"Trisong Detsen #1" = 10
+	"Trisumje #1" = 10
+	"Tritog #1" = 10
+	"Tsensong #2" = 10
+	"Yagana #0" = -1
+	"Youma #0" = -1
+	"Yuniang #0" = -1
+	"Zhangtsun #1" = 10
+	"Ösung #2" = 10
+}
+leader_names = {
+	"Gampo"
+	"Phuntsok"
+	"Sonam"
+	"Sregs"
+	"Srong"
+	"Tashi"
+	"Thekchen"
+	"Tsewang"
+	"Wangdak"
+	"Wangdue"
+}
+ship_names = {
+	"Barkam"
+	"Dartsendo"
+	"Gartse"
+	"Gyantse"
+	"Lhasa"
+	"Lhotse"
+	"Makalu"
+	"Nagqu"
+	"Nedong"
+	"Nyingchi"
+	"Pelbar"
+	"Qamdo"
+	"Sakya"
+	"Shigatse"
+	"Tinggri"
+}

@@ -1,0 +1,208 @@
+ck2_converter_generated = yes
+graphical_culture = westerngfx
+color = { 93 194 122 }
+revolutionary_colors = { 6 13 6 }
+historical_idea_groups = {
+	defensive_ideas
+	trade_ideas
+	religious_ideas
+	diplomatic_ideas
+	economic_ideas
+	innovativeness_ideas
+	offensive_ideas
+	spy_ideas
+}
+historical_units = {
+	anglofrench_line
+	dutch_maurician
+	french_bluecoat
+	french_caracolle
+	french_cuirassier
+	french_dragoon
+	french_impulse
+	mixed_order_infantry
+	napoleonic_lancers
+	napoleonic_square
+	open_order_cavalry
+	swiss_landsknechten
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+}
+monarch_names = {
+	"Adriano #0" = 0
+	"Agiprand #1" = 10
+	"Alberto #2" = 10
+	"Anastasia #0" = -1
+	"Andrea #4" = 10
+	"Antonino #0" = 0
+	"Atenolfo #2" = 10
+	"Ausilia #0" = -1
+	"Ausonia #0" = -1
+	"Beatrice #0" = -1
+	"Beorhtwine #1" = 10
+	"Beornræd #1" = 10
+	"Bonaventura #1" = 10
+	"Borso #1" = 10
+	"Comita #0" = 0
+	"Corrado #2" = 10
+	"Durante #1" = 10
+	"Ettore #1" = 10
+	"Federigo #1" = 10
+	"Gaucher #1" = 10
+	"Giacinta #0" = -1
+	"Giacinto #0" = 0
+	"Gian #0" = 0
+	"Gumpert #1" = 10
+	"Hilderic #1" = 10
+	"Hilmagis #1" = 10
+	"Judith #0" = -1
+	"Karl #1" = 10
+	"Marcella #0" = -1
+	"Margherita #0" = -1
+	"Marquisa #0" = -1
+	"Martin #1" = 10
+	"Martina #0" = -1
+	"Nunzia #0" = -1
+	"Poppo #1" = 10
+	"Prospero #0" = 0
+	"Sante #1" = 10
+	"Simone #1" = 10
+	"Ugoccione #0" = 0
+	"Valentina #0" = -1
+	"Virginia #0" = -1
+	"Vitale #0" = 0
+	"Wegelenzo #1" = 10
+}
+leader_names = {
+	"Agrain des Ubaz"
+	"Alleman"
+	"Artaud"
+	"Lesdiguières"
+	"Pape de Saint Auban"
+	"d'Abon"
+	"d'Agoult"
+	"d'Alande-Mirabel"
+	"d'Alauzon"
+	"d'Albon"
+	"d'Andrevet"
+	"d'Angerès"
+	"d'Arbalestier"
+	"d'Arcilay"
+	"d'Aspremont"
+	"de Balathier"
+	"de Bardonnenche"
+	"de Beaumont"
+	"de Belmont"
+	"de Bernard"
+	"de Bocsozel"
+	"de Bompart"
+	"de Bonlieu"
+	"de Boulieu"
+	"de Bressieu"
+	"de Calignon"
+	"de Chalendar"
+	"de Chambarlhac"
+	"de Chambly"
+	"de Champiney"
+	"de Cheilus"
+	"de Clérieux"
+	"de Dié"
+	"de Domaine"
+	"de Forbin"
+	"de Gandil"
+	"de Genève"
+	"de Granges"
+	"de La Balme"
+	"de La Farge"
+	"de La Porte"
+	"de La Tour du Pin"
+	"de Marcieu"
+	"de Miribel"
+	"de Mollin"
+	"de Montchenu"
+	"de Montferrat"
+	"de Mérins"
+	"de Peccat"
+	"de Peloux"
+	"de Perdrix"
+	"de Pracomtal"
+	"de Périssol"
+	"de Révilasc"
+	"de Sassenage"
+	"de Seyssel"
+	"de Virieu"
+	"de l'Espine"
+	"de la Chambre"
+	"du Terrail"
+}
+ship_names = {
+	"Apprieu"
+	"Barnave"
+	"Beaurepaire"
+	"Bellegarde-Poussieu"
+	"Bourg d'Oisans"
+	"Bourg-de-Péage"
+	"Bourgoin"
+	"Briançon"
+	"Cessieu"
+	"Clelles"
+	"Crolles"
+	"Dieu-le-Fit"
+	"Embrun"
+	"Gap"
+	"Grenoble"
+	"Huez"
+	"La Côte Saint André"
+	"La Mure"
+	"La Tour du Pin"
+	"Le Poet-Laval"
+	"Le Pont de Claix"
+	"Le Teil"
+	"Les Abrets"
+	"Livet-et-Gavet"
+	"Loriol"
+	"Lus la Croix Haute"
+	"Mens"
+	"Moirans"
+	"Montélimar"
+	"Rochemaure"
+	"Roussillon"
+	"Saillans"
+	"Saint Clair de la Tour"
+	"Saint Etienne en Dévoluy"
+	"Saint Geoir"
+	"Saint Jean de Bournay"
+	"Saint Laurent en Royan"
+	"Saint Roman"
+	"Sauzet"
+	"Serres"
+	"Tullin"
+	"Valbonnais"
+	"Valence"
+	"Venosc"
+	"Veynes"
+	"Vienne"
+	"Vif"
+	"Vizille"
+	"Voiron"
+	"Voreppe"
+}
+army_names = {
+	"Armée de $PROVINCE$"
+	"Armée de l'Embrunais"
+	"Armée des Baronnies"
+	"Armée du Briançonnais"
+	"Armée du Champsaur"
+	"Armée du Dauphin"
+	"Armée du Diois"
+	"Armée du Dévoluy"
+	"Armée du Gapençais"
+	"Armée du Grésivaudan"
+	"Armée du Queyras"
+	"Armée du Royans"
+	"Armée du Trièves"
+	"Armée du Valentinois"
+	"Armée du Vercors"
+	"Armée du Viennois"
+}

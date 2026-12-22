@@ -1,0 +1,56 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = muslim
+religion = jain
+primary_culture = bedouin_arabic
+capital = 2099
+add_accepted_culture = sinhala
+1444.11.11= {
+	monarch = {
+		name = "Sulayman"
+		dynasty = "Kirazid"
+		adm = 3
+		dip = 2
+		mil = 1
+		birth_date = 1404.4.2
+		religion = jain
+		culture = bedouin_arabic
+	}
+	add_ruler_personality = benevolent_personality
+	add_ruler_personality = kind_hearted_personality
+	queen = {
+		name = "Paymaneh"
+		dynasty = "Kirazid"
+		adm = 2
+		dip = 3
+		mil = 2
+		country_of_origin = KND
+		birth_date = 1406.6.6
+		death_date = 1466.6.6
+		female = yes
+		religion = jain
+		culture = bedouin_arabic
+	}
+	add_queen_personality = fierce_negotiator_personality
+	add_queen_personality = intricate_web_weaver_personality
+	heir = {
+		name = "Sulayman"
+		monarch_name = "Sulayman II"
+		dynasty = "Kirazid"
+		adm = 6
+		dip = 2
+		mil = 5
+		birth_date = 1431.3.12
+		death_date = 1496.3.12
+		claim = 89
+		religion = jain
+		culture = bedouin_arabic
+	}
+	add_heir_personality = secretive_personality
+	add_heir_personality = silver_tongue_personality
+}
+1444.11.11= {
+	add_prestige = 62
+	add_treasury = 79
+}

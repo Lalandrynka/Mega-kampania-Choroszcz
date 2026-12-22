@@ -1,0 +1,15 @@
+government = monarchy
+government_rank = 1
+technology_group = eastern
+religion = slavic_pagan_reformed
+primary_culture = slovak
+capital = 1864
+
+1444.11.11 = {
+    add_government_reform = feudalism_reform
+
+    add_subject = {
+        subject_type = vassal
+        overlord = BOH
+    }
+}

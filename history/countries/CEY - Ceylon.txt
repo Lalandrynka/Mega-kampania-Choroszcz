@@ -1,0 +1,58 @@
+government = monarchy
+add_government_reform = plutocratic_reform
+government_rank = 2
+technology_group = muslim
+religion = jain
+primary_culture = bedouin_arabic
+capital = 572
+mercantilism = 15
+add_accepted_culture = kannada
+add_accepted_culture = sinhala
+1444.11.11= {
+	monarch = {
+		name = "Musa II"
+		dynasty = "Kirazid"
+		adm = 3
+		dip = 3
+		mil = 3
+		birth_date = 1406.10.1
+		religion = jain
+		culture = bedouin_arabic
+	}
+	add_ruler_personality = bold_fighter_personality
+	add_ruler_personality = tolerant_personality
+	queen = {
+		name = "Sajida"
+		dynasty = "Kirazid"
+		adm = 2
+		dip = 3
+		mil = 4
+		country_of_origin = CEY
+		birth_date = 1409.4.26
+		death_date = 1469.4.26
+		female = yes
+		religion = jain
+		culture = bedouin_arabic
+	}
+	add_queen_personality = benevolent_personality
+	add_queen_personality = kind_hearted_personality
+	heir = {
+		name = "Jibril"
+		monarch_name = "Jibril"
+		dynasty = "Kirazid"
+		adm = 4
+		dip = 3
+		mil = 3
+		birth_date = 1427.1.20
+		death_date = 1492.1.20
+		claim = 89
+		religion = jain
+		culture = bedouin_arabic
+	}
+	add_heir_personality = infertile_personality
+	add_heir_personality = well_connected_personality
+}
+1444.11.11= {
+	add_prestige = 64
+	add_treasury = 48
+}

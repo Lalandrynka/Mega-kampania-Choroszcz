@@ -1,0 +1,183 @@
+ck2_converter_generated = yes
+graphical_culture = westerngfx
+color = { 235 196 231 }
+revolutionary_colors = { 5 13 6 }
+historical_idea_groups = {
+	administrative_ideas
+	defensive_ideas
+	diplomatic_ideas
+	offensive_ideas
+	trade_ideas
+	economic_ideas
+	innovativeness_ideas
+	quality_ideas
+}
+historical_units = {
+	anglofrench_line
+	french_bluecoat
+	french_carabinier
+	french_caracolle
+	french_dragoon
+	french_impulse
+	italian_condotta
+	mixed_order_infantry
+	napoleonic_lancers
+	napoleonic_square
+	open_order_cavalry
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+}
+monarch_names = {
+	"Ablach #0" = -1
+	"Agostino #0" = 0
+	"Alda #0" = -1
+	"Aleramo #1" = 10
+	"Alisia #0" = -1
+	"Ambrosia #0" = -1
+	"Aurelio #0" = 0
+	"Ausilia #0" = -1
+	"Bartolomeo #0" = 0
+	"Benedetto #0" = 0
+	"Bona #0" = -1
+	"Camilla #0" = -1
+	"Cecilia #0" = -1
+	"Cornelio #1" = 10
+	"Costante #1" = 10
+	"Cydifor #1" = 10
+	"Deroch #1" = 10
+	"Dioniso #2" = 10
+	"Dubgilla #0" = -1
+	"Eugenio #1" = 10
+	"Federigo #1" = 10
+	"Felicia #0" = -1
+	"Folco #1" = 10
+	"Fortunato #0" = 0
+	"Galeazzo #1" = 10
+	"Garivald #1" = 10
+	"Gilberto #1" = 10
+	"Gualtari #1" = 10
+	"Guidone #0" = 0
+	"Ippolito #0" = 0
+	"Leonello #0" = 0
+	"Lodovica #0" = -1
+	"Lucio #0" = 0
+	"Lucrezia #0" = -1
+	"Marcomer #1" = 10
+	"Muirne #0" = -1
+	"Rainero #0" = 0
+	"Rinaldo #0" = 0
+	"Sofia #0" = -1
+	"Sozzo #0" = 0
+	"Stentore #1" = 10
+	"Tipraite #2" = 10
+	"Tiziana #0" = -1
+	"Valentina #1" = -1
+}
+leader_names = {
+	"Alfieri"
+	"Arborio Mella"
+	"Asinari"
+	"Balbo"
+	"Benso"
+	"Boncompagni Ludovisi"
+	"Borromeo"
+	"Bosco"
+	"Botta"
+	"Broglia"
+	"Cacherano"
+	"Cafasso"
+	"Cantatore di Breo"
+	"Carignano"
+	"Casati"
+	"Chiodo"
+	"Cisa Asinari"
+	"Cottolengo"
+	"Doria di Cirié"
+	"Ferrero-Fiesco"
+	"Fiesco"
+	"Gaetani"
+	"Gaetani dell'Aquila"
+	"Galletti"
+	"Gioberti"
+	"Lascaris"
+	"Luserna di Bonifacio"
+	"Luserna di Campiglione"
+	"Luserna di Chiaberto"
+	"Melzi"
+	"Micca"
+	"Paleologi Montferrato"
+	"Pallavicini"
+	"Solaro"
+	"Taparelli"
+	"Valdo"
+	"Valfré"
+	"Vico"
+	"d'Acaja"
+	"d'Appiani d'Aragona"
+	"d'Attalaya"
+	"d'Incisa"
+	"d'Ottaiano"
+	"de Maretta"
+	"del Marco"
+	"del Monte"
+	"del Vasto"
+	"della Torre"
+	"di Busca"
+	"di Cadoval"
+	"di Cardé"
+	"di Challant"
+	"di Luserna"
+	"di Paesana"
+	"di Saluzzo"
+	"di Savoia"
+}
+ship_names = {
+	"Adelaide di Susa"
+	"Aimone"
+	"Albane"
+	"Amedeo Coda"
+	"Annecy"
+	"Bauges"
+	"Bellevaux"
+	"Biancamano"
+	"Bonifacio"
+	"Casa di Savoia"
+	"Chablais"
+	"Chambéry"
+	"Contamine-sur-Arve"
+	"Dora Riparia"
+	"Edoardo"
+	"Entremont"
+	"Faucigny"
+	"Filippo"
+	"Genevois"
+	"Giacomo"
+	"Hautecombe"
+	"Jaquerio"
+	"Lac du Bourget"
+	"Leysse"
+	"Maurienne"
+	"Oddone"
+	"Piemonte"
+	"Pietro I"
+	"Sacra Sindone"
+	"San Domenico"
+	"San Donato"
+	"San Paolo"
+	"San Salvario"
+	"Sangone"
+	"Santa Rita"
+	"Stura di Lanzo"
+	"Talloires"
+	"Tamié"
+	"Tarentaise"
+	"Tommaso"
+	"Torino"
+	"Umberto Sabaudia"
+	"Val d'Aosta"
+	"fiume Po"
+}
+army_names = {
+	"Armata di $PROVINCE$"
+}

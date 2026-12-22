@@ -1,0 +1,122 @@
+ck2_converter_generated = yes
+graphical_culture = westerngfx
+color = { 205 38 38 }
+revolutionary_colors = { 13 5 8 }
+historical_idea_groups = {
+	defensive_ideas
+	expansion_ideas
+	religious_ideas
+	offensive_ideas
+	naval_ideas
+	spy_ideas
+	economic_ideas
+	quality_ideas
+}
+historical_units = {
+	bardiche_infantry
+	druzhina_cavalry
+	eastern_carabinier
+	eastern_militia
+	eastern_skirmisher
+	eastern_uhlan
+	muscovite_caracolle
+	muscovite_cossack
+	muscovite_musketeer
+	muscovite_soldaty
+	russian_cuirassier
+	russian_green_coat
+	russian_lancer
+	russian_mass
+	russian_petrine
+	slavic_stradioti
+}
+monarch_names = {
+	"Agilbert #0" = 0
+	"Anakan #2" = 10
+	"Bezprym #1" = 10
+	"Boleslaw #2" = 10
+	"Borzyslaw #0" = 0
+	"Budziwuj #1" = 10
+	"Dobrogost #1" = 10
+	"Dobromir #1" = 10
+	"Domawuj #1" = 10
+	"Gierolt #0" = 0
+	"Izbor #5" = 10
+	"Jacek #1" = 10
+	"Kenna #0" = -1
+	"Konrad #1" = 10
+	"Lev #0" = 0
+	"Lucja #0" = -1
+	"Milosz #1" = 10
+	"Mszczuj #1" = 10
+	"Nadbor #3" = 10
+	"Odon #1" = 10
+	"Pawel #1" = 10
+	"Prendota #0" = 0
+	"Rogneda #0" = -1
+	"Rostislav #0" = 0
+	"Scholastyka #0" = -1
+	"Sedzimir #1" = 10
+	"Siemowit #1" = 10
+	"Skarbimir #1" = 10
+	"Smiechna #0" = -1
+	"Stanislawa #0" = -1
+	"Stoigniew #1" = 10
+	"Strasz #2" = 10
+	"Svjetlana #0" = -1
+	"Twardomir #2" = 10
+	"Uways #0" = 0
+	"Vladislav #0" = 0
+	"Waclaw #0" = 0
+	"Wielislaw #1" = 10
+	"Wieslaw #1" = 10
+	"Wislawa #0" = -1
+	"Witosz #0" = 0
+	"Wojciech #0" = 0
+	"Zbyszko #0" = 0
+	"Zdislav #0" = 0
+}
+leader_names = {
+	"Apraksin"
+	"Bagration"
+	"Barclay de Tolly"
+	"Bibikoff"
+	"Bodisco"
+	"Boruffsin"
+	"Golitzin"
+	"Kaibula"
+	"Kamenski"
+	"Kolzoff"
+	"Mensjikov"
+	"Mustislavski"
+	"Ostermann Tolstoy"
+	"Paletskij"
+	"Rajevski"
+	"Schuvalov"
+	"Sjeremetjev"
+	"Sjtjenjatvev"
+	"Tiesenhusen"
+	"Vasiljevitj"
+	"von Buxhoevden"
+	"von Knorring"
+	"von Lascy"
+}
+ship_names = {
+	"Coluna"
+	"Cortiza"
+	"D. Aleksandrovich"
+	"Dmitri Donskoi"
+	"Iausa"
+	"Ivan Kalita"
+	"Klin"
+	"Moscha"
+	"Mosnisk"
+	"Olescho"
+	"Piersek"
+	"Rurik"
+	"Schorna"
+	"Troitzkoy"
+	"Vasiliy I"
+	"Volga"
+	"Wolok"
+}

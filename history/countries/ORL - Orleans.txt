@@ -1,0 +1,26 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = lollard
+primary_culture = italian
+capital = 4776
+add_accepted_culture = andalucian
+1444.11.11= {
+	monarch = {
+		name = "Sante"
+		dynasty = "Munichingi"
+		adm = 2
+		dip = 2
+		mil = 2
+		birth_date = 1419.2.18
+		religion = lollard
+		culture = italian
+	}
+	add_ruler_personality = drunkard_personality
+	add_ruler_personality = righteous_personality
+}
+1444.11.11= {
+	add_prestige = 7
+	add_treasury = 92
+}

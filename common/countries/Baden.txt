@@ -1,0 +1,119 @@
+ck2_converter_generated = yes
+graphical_culture = westerngfx
+color = { 117 161 67 }
+revolutionary_colors = { 8 5 8 }
+historical_idea_groups = {
+	trade_ideas
+	defensive_ideas
+	religious_ideas
+	economic_ideas
+	diplomatic_ideas
+	innovativeness_ideas
+	offensive_ideas
+	spy_ideas
+}
+historical_units = {
+	austrian_grenzer
+	austrian_hussar
+	austrian_jaeger
+	austrian_tercio
+	austrian_white_coat
+	dutch_maurician
+	halberd_infantry
+	mixed_order_infantry
+	napoleonic_lancers
+	napoleonic_square
+	open_order_cavalry
+	prussian_uhlan
+	swiss_landsknechten
+	western_medieval_knights
+	western_men_at_arms
+}
+monarch_names = {
+	"Adalhard #1" = 10
+	"Adriano #0" = 0
+	"Adèla #0" = -1
+	"Alda #1" = -1
+	"Alessio #2" = 10
+	"Andrea #3" = 10
+	"Battista #1" = 10
+	"Benedetta #0" = -1
+	"Bona #0" = -1
+	"Borso #1" = 10
+	"Ciro #0" = 0
+	"Clotilde #0" = -1
+	"Cornelio #2" = 10
+	"Corrado #1" = 10
+	"Davide #1" = 10
+	"Erlembald #1" = 10
+	"Filippa #1" = -1
+	"Gaucher #1" = 10
+	"Guerrino #0" = 0
+	"Ingomer #1" = 10
+	"Leone #0" = 0
+	"Liutfrid #2" = 10
+	"Lodovico #0" = 0
+	"Lucio #1" = 10
+	"Martina #0" = -1
+	"Oreste #0" = 0
+	"Ottobono #0" = 0
+	"Reccared #1" = 10
+	"Roger #0" = 0
+	"Sico #1" = 10
+	"Simone #1" = 10
+	"Ulrich #1" = 10
+	"Vitale #0" = 0
+	"Wido #1" = 10
+}
+leader_names = {
+	"Albers"
+	"Baehr"
+	"Beer"
+	"Benthens"
+	"Breh"
+	"Bächtold"
+	"Eisenkolb"
+	"Erb"
+	"Ferstenfeld"
+	"Fischer"
+	"Grether"
+	"Göhringer"
+	"Heitzmann"
+	"Helff"
+	"Kempf"
+	"Klee"
+	"Mackensen"
+	"Römermann"
+	"Schüßler"
+	"Steinmann"
+	"Tientjen"
+	"Tuve"
+	"Wachsmuth"
+}
+ship_names = {
+	"Bretten"
+	"Bruchsal"
+	"Constance"
+	"Eberbach"
+	"Feldberg"
+	"Freiburg"
+	"Heidelberg"
+	"Karlsruhe"
+	"Kinzig"
+	"Lahr"
+	"Linzgau"
+	"Lörrach"
+	"Mannheim"
+	"Markgraf Bernard I"
+	"Markgraf Hermann"
+	"Markgraf Karl I"
+	"Offenburg"
+	"Rastatt"
+	"Rhein"
+	"Tauber"
+	"Villingen"
+}
+army_names = {
+	"Armee von $PROVINCE$"
+	"Markgräfische Garde"
+}

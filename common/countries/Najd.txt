@@ -1,0 +1,112 @@
+ck2_converter_generated = yes
+graphical_culture = muslimgfx
+color = { 50 105 70 }
+revolutionary_colors = { 0 9 0 }
+historical_idea_groups = {
+	religious_ideas
+	defensive_ideas
+	trade_ideas
+	administrative_ideas
+	offensive_ideas
+	diplomatic_ideas
+	economic_ideas
+	quality_ideas
+}
+historical_units = {
+	afsharid_reformed
+	afsharid_reformed_infantry
+	muslim_dragoon
+	muslim_mass_infantry
+	persian_cavalry_charge
+	persian_footsoldier
+	persian_rifle
+	persian_shamshir
+	qizilbash_cavalry_unit
+	tofongchis_musketeer
+	topchis_artillery
+}
+monarch_names = {
+	"Aarif #0" = 0
+	"Abdul #1" = 10
+	"Abdul-Jaleel #1" = 10
+	"Abdul-Wahab #0" = 0
+	"Abdullah #0" = 0
+	"Akin #0" = 0
+	"Ali #0" = 0
+	"Alim #0" = 0
+	"Amsha #0" = -1
+	"Apollonia #0" = -1
+	"Aram #2" = 10
+	"Azam #2" = 10
+	"Bérété #0" = 0
+	"Diakhaba #0" = 0
+	"Fadil #1" = 10
+	"Habiba #0" = -1
+	"Hafiz #0" = 0
+	"Halil #0" = 0
+	"Hasan #0" = 0
+	"Hussayn #2" = 10
+	"Is'mail #2" = 10
+	"Isa #0" = 0
+	"Jabir #2" = 10
+	"Khaireddin #1" = 10
+	"Lorane #0" = -1
+	"Mahdi #1" = 10
+	"Mariam #0" = -1
+	"Maryam #0" = -1
+	"Mubarak #0" = 0
+	"Muhammad #1" = 10
+	"Murad #0" = 0
+	"Musa #0" = 0
+	"Muslihiddin #0" = 0
+	"Najib #1" = 10
+	"Parween #0" = -1
+	"Qutham #1" = 10
+	"Rasa #0" = -1
+	"Sa'daddin #1" = 10
+	"Saaman #0" = -1
+	"Sabba #0" = -1
+	"Sadiq #1" = 10
+	"Saghar #0" = -1
+	"Setara #0" = -1
+	"Shaiban #3" = 10
+	"Shamir #1" = 10
+	"Shararah #0" = -1
+	"Shogofa #0" = -1
+	"Shola #0" = -1
+	"Sholah #0" = -1
+	"Shujah #1" = 10
+	"Simin #0" = -1
+	"Souzan #0" = -1
+	"Sulayman #1" = 10
+	"Tanaz #0" = -1
+	"Ubayd #3" = 10
+	"Ubaydallah #1" = 10
+	"Uways #1" = 10
+	"Zeyd #0" = 0
+}
+leader_names = {
+	"Akil"
+	"Al Farran"
+	"Al Jaber"
+	"Al Nubi"
+	"Al Sabah"
+	"Atef"
+	"Billah"
+	"Kanasani"
+	"Madani"
+	"Surur"
+}
+ship_names = {
+	"Ad-Dahna"
+	"Ad-Dilam"
+	"Al-Armah"
+	"Al-Bayad"
+	"Ar-Riyad"
+	"Jabal Tuwayo"
+	"Nafüd Ad-Dahy"
+	"Nafüd As-Sirrah"
+	"Nafüd Qunayfidahah"
+	"Nafüd Shuqayyiqah"
+	"Shaqra"
+}

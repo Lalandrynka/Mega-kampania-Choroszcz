@@ -1,0 +1,108 @@
+ck2_converter_generated = yes
+graphical_culture = westerngfx
+color = { 170 43 21 }
+revolutionary_colors = { 0 5 0 }
+historical_idea_groups = {
+	defensive_ideas
+	offensive_ideas
+	economic_ideas
+	spy_ideas
+	innovativeness_ideas
+	administrative_ideas
+	religious_ideas
+	diplomatic_ideas
+}
+historical_units = {
+	austrian_grenzer
+	austrian_hussar
+	austrian_jaeger
+	austrian_tercio
+	austrian_white_coat
+	dutch_maurician
+	mixed_order_infantry
+	napoleonic_lancers
+	napoleonic_square
+	open_order_cavalry
+	swiss_landsknechten
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+}
+monarch_names = {
+	"Adhemar #1" = 10
+	"Adriano #1" = 10
+	"Alda #0" = -1
+	"Alo #1" = 10
+	"Ansfrid #1" = 10
+	"Arnolfo #0" = 0
+	"Berenice #1" = -1
+	"Bilal #0" = 0
+	"Cosimo #0" = 0
+	"Dora #0" = -1
+	"Drzislav #0" = 0
+	"Ferdulf #1" = 10
+	"Fiorello #1" = 10
+	"Galasso #1" = 10
+	"Gastone #1" = 10
+	"Geraldo #1" = 10
+	"Gerardo #0" = 0
+	"Giano #2" = 10
+	"Gilberto #1" = 10
+	"Guigliadore #1" = 10
+	"Jacopo #0" = 0
+	"Livia #1" = -1
+	"Luca #0" = 0
+	"Lucio #0" = 0
+	"Lucrezia #0" = -1
+	"Maria #1" = -1
+	"Pandolfo #1" = 10
+	"Pemmo #1" = 10
+	"Penno #1" = 10
+	"Pietro #3" = 10
+	"Radul #0" = 0
+	"Radwald #2" = 10
+	"Sajida #0" = -1
+	"Secondotto #0" = 0
+	"Serafino #0" = 0
+	"Sibylla #0" = -1
+	"Silvana #1" = -1
+	"Stefano #2" = 10
+	"Taino #1" = 10
+	"Ugolino #1" = 10
+	"Wenjie #0" = 0
+}
+leader_names = {
+	"Abenthung"
+	"Aschbacher"
+	"Blattl"
+	"Bucher"
+	"Eisenstecken"
+	"Hagleitner"
+	"Haspinger"
+	"Hofer"
+	"Krismer"
+	"Luger"
+	"Oblasser"
+	"Pfurtscheller"
+	"Rapp"
+	"Santer"
+	"Scholl"
+	"Speckbacher"
+	"Straub"
+	"Thalguter"
+}
+ship_names = {
+	"Bozen"
+	"Brenner"
+	"Brixen"
+	"Inn"
+	"Innsbruck"
+	"Kufstein"
+	"Meran"
+	"Stubaital"
+	"Zillertal"
+	"Öztal"
+}
+army_names = {
+	"Armee von $PROVINCE$"
+}

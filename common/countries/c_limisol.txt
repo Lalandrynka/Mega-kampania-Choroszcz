@@ -1,0 +1,12 @@
+ck2_converter_generated = yes
+graphical_culture = easterngfx
+color = { 231 22 159 }
+monarch_names = {
+	"Evangelos #0" = 0
+	"Ioustinianos #0" = 0
+	"Konstantios #0" = 0
+	"Maurikios #0" = 0
+	"Pankratios #0" = 0
+	"Philippa #0" = -1
+	"Sabas #0" = 0
+}

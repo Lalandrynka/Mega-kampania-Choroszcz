@@ -1,0 +1,57 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = lollard
+primary_culture = ligurian
+capital = 102
+add_accepted_culture = piedmontese
+elector = yes
+1444.11.11= {
+	monarch = {
+		name = "Arderico"
+		dynasty = "Gaidoaldingi"
+		adm = 4
+		dip = 3
+		mil = 2
+		birth_date = 1402.8.4
+		religion = lollard
+		culture = ligurian
+	}
+	add_ruler_personality = malevolent_personality
+	add_ruler_personality = tactical_genius_personality
+	queen = {
+		name = "Maddalena"
+		dynasty = "Munichingi"
+		adm = 2
+		dip = 4
+		mil = 1
+		country_of_origin = Z16
+		birth_date = 1412.10.6
+		death_date = 1472.10.6
+		female = yes
+		religion = lollard
+		culture = ligurian
+	}
+	add_queen_personality = craven_personality
+	add_queen_personality = secretive_personality
+	heir = {
+		name = "Prospero"
+		monarch_name = "Prospero"
+		dynasty = "Gaidoaldingi"
+		adm = 4
+		dip = 4
+		mil = 3
+		birth_date = 1419.12.21
+		death_date = 1484.12.21
+		claim = 89
+		religion = lollard
+		culture = ligurian
+	}
+	add_heir_personality = inspiring_leader_personality
+	add_heir_personality = tolerant_personality
+}
+1444.11.11= {
+	add_prestige = 70
+	add_treasury = 61
+}

@@ -1,0 +1,18 @@
+PO1_ideas = {
+start = {
+trade_efficiency = 0.15
+global_trade_power = 0.15
+}
+bonus = { merchants = 1 }
+
+
+trigger = { tag = Z50 }
+
+
+free_trade = { trade_range_modifier = 0.25 }
+baltic_trade = { merchants = 1 }
+light_fleet = { light_ship_power = 0.25 }
+charter_companies = { global_trade_power = 0.20 }
+banking = { interest = -1 }
+republican_merit = { republican_tradition = 0.5 }
+}

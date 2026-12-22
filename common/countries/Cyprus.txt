@@ -1,0 +1,101 @@
+ck2_converter_generated = yes
+graphical_culture = easterngfx
+color = { 245 200 30 }
+revolutionary_colors = { 8 0 16 }
+historical_idea_groups = {
+	defensive_ideas
+	religious_ideas
+	offensive_ideas
+	spy_ideas
+	trade_ideas
+	maritime_ideas
+	economic_ideas
+	diplomatic_ideas
+}
+historical_units = {
+	eastern_carabinier
+	eastern_knights
+	eastern_medieval_infantry
+	eastern_militia
+	eastern_skirmisher
+	eastern_uhlan
+	ottoman_lancer
+	ottoman_new_model
+	ottoman_nizami_cedid
+	ottoman_reformed_janissary
+	ottoman_reformed_spahi
+	ottoman_sekban
+	ottoman_spahi
+	ottoman_toprakli_dragoon
+	ottoman_toprakli_hit_and_run
+	slavic_stradioti
+}
+monarch_names = {
+	"Adelmio #1" = 10
+	"Alexios #1" = 10
+	"Andreas #2" = 10
+	"Arsenios #0" = 0
+	"Baldassarre #2" = 10
+	"Bartholomaios #1" = 10
+	"Baudouin #1" = 10
+	"Boethios #0" = 0
+	"Bosporios #0" = 0
+	"Costanzo #1" = 10
+	"Damianos #2" = 10
+	"Daniel #0" = 0
+	"Ealdhun #1" = 10
+	"Elisabetta #1" = -1
+	"Epiphania #0" = -1
+	"Erchempert #1" = 10
+	"Eustathios #1" = 10
+	"Flamula #1" = -1
+	"Gabriel #0" = 0
+	"Gastone #1" = 10
+	"Gennadios #1" = 10
+	"Gerhard #1" = 10
+	"Guidone #1" = 10
+	"Helias #1" = 10
+	"Herakleios #0" = 0
+	"Hermenfred #1" = 10
+	"Himerios #0" = 0
+	"Indulf #1" = 10
+	"Ioannikios #1" = 10
+	"Ioulianos #1" = 10
+	"Ioustina #0" = -1
+	"Jaufré #1" = 10
+	"Konstantia #0" = -1
+	"Konstantine #1" = -1
+	"Lazzaro #1" = 10
+	"Pelagia #0" = -1
+	"Philaretos #1" = 10
+	"Polykarpos #2" = 10
+	"Rodwald #1" = 10
+	"Svetozar #0" = 0
+	"Symmachos #0" = 0
+	"Valerios #0" = 0
+	"Zenobia #0" = -1
+}
+leader_names = {
+	"Bragadin"
+	"Crispo"
+	"Doria"
+	"Fadrigue"
+	"Lusignans"
+	"Melissinos"
+	"Plethon"
+	"Rendis"
+	"Saraceno"
+	"Tocco"
+}
+ship_names = {
+	"Agios Georgios"
+	"Kato Yialla"
+	"Lachi"
+	"Leivadi"
+	"Lempa"
+	"Maa"
+	"Maurvoll"
+	"Pakhyammos"
+	"Pomos"
+	"Symvoulos"
+}

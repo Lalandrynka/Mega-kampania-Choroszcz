@@ -1,0 +1,13 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = lollard
+primary_culture = italian
+capital = 209
+add_accepted_culture = andalucian
+add_accepted_culture = norse
+1444.11.11= {
+	add_prestige = 7
+	add_treasury = 92
+}

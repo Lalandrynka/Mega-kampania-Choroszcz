@@ -1,0 +1,55 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = lollard
+primary_culture = italian
+capital = 179
+1444.11.11= {
+	monarch = {
+		name = "Aloisia"
+		dynasty = "Sorrenti"
+		adm = 2
+		dip = 3
+		mil = 3
+		birth_date = 1401.5.13
+		female = yes
+		religion = lollard
+		culture = italian
+	}
+	add_ruler_personality = loose_lips_personality
+	add_ruler_personality = sinner_personality
+	queen = {
+		name = "Bassiano"
+		dynasty = "Gaidoaldingi"
+		adm = 3
+		dip = 2
+		mil = 2
+		country_of_origin = BOU
+		birth_date = 1386.9.22
+		death_date = 1446.9.22
+		religion = lollard
+		culture = italian
+	}
+	add_queen_personality = babbling_buffoon_personality
+	add_queen_personality = loose_lips_personality
+	heir = {
+		name = "Agostino"
+		monarch_name = "Agostino"
+		dynasty = "Sorrenti"
+		adm = 1
+		dip = 3
+		mil = 0
+		birth_date = 1437.1.21
+		death_date = 1502.1.21
+		claim = 89
+		religion = lollard
+		culture = italian
+	}
+	add_heir_personality = well_connected_personality
+	add_heir_personality = zealot_personality
+}
+1444.11.11= {
+	add_prestige = 53
+	add_treasury = 100
+}

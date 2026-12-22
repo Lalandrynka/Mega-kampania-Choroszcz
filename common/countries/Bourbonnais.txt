@@ -1,0 +1,189 @@
+ck2_converter_generated = yes
+graphical_culture = westerngfx
+color = { 0 140 165 }
+revolutionary_colors = { 13 5 13 }
+historical_idea_groups = {
+	defensive_ideas
+	trade_ideas
+	religious_ideas
+	diplomatic_ideas
+	economic_ideas
+	innovativeness_ideas
+	offensive_ideas
+	spy_ideas
+}
+historical_units = {
+	anglofrench_line
+	dutch_maurician
+	french_bluecoat
+	french_caracolle
+	french_cuirassier
+	french_dragoon
+	french_impulse
+	mixed_order_infantry
+	napoleonic_lancers
+	napoleonic_square
+	open_order_cavalry
+	swiss_landsknechten
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+}
+monarch_names = {
+	"Agiprand #1" = 10
+	"Agnese #1" = -1
+	"Agostino #0" = 0
+	"Alcide #1" = 10
+	"Aloisia #1" = -1
+	"Alvise #2" = 10
+	"Amaury #1" = 10
+	"Ascanio #0" = 0
+	"Aubry #1" = 10
+	"Ausonia #0" = -1
+	"Bassiano #0" = 0
+	"Benedetta #0" = -1
+	"Beorhtwine #1" = 10
+	"Beornræd #1" = 10
+	"Bertoldo #2" = 10
+	"Buonconte #1" = 10
+	"Candida #1" = -1
+	"Carla #0" = -1
+	"Cornelio #0" = 0
+	"Dioniso #0" = 0
+	"Durante #0" = 0
+	"Fadl #1" = 10
+	"Felice #1" = 10
+	"Filippa #0" = -1
+	"Flora #0" = -1
+	"Gerardo #0" = 0
+	"Guidone #1" = 10
+	"Gumpert #1" = 10
+	"Hilderic #1" = 10
+	"Hilmagis #1" = 10
+	"Ippolita #0" = -1
+	"Leone #0" = 0
+	"Martin #1" = 10
+	"Martino #1" = 10
+	"Obizzino #0" = 0
+	"Poppo #1" = 10
+	"Ramadan #1" = 10
+	"Sáerlaith #0" = -1
+	"Taino #1" = 10
+	"Ugo #1" = 10
+	"Valerio #1" = 10
+	"Wegelenzo #1" = 10
+}
+leader_names = {
+	"Aujay de la Dure"
+	"Cordeboeuf de Beauverger"
+	"Hutteau d'Origny"
+	"Motier de La Fayette"
+	"d'Arcy d'Ally"
+	"d'Arfeuil"
+	"d'Arnoux"
+	"d'Ussel"
+	"de Bar"
+	"de Barbançois"
+	"de Barbarin"
+	"de Basmaison"
+	"de Beauvoir"
+	"de Bellenaves"
+	"de Bodinat"
+	"de Boisé"
+	"de Bonnefont"
+	"de Bonnevie"
+	"de Boucaumont"
+	"de Bourbon-Busset"
+	"de Bressoles"
+	"de Breuil"
+	"de Buchepot"
+	"de Buysson"
+	"de Chabannes de La Palice"
+	"de Champfeu"
+	"de Chazeron"
+	"de Faucompré"
+	"de Fontanges"
+	"de Frémont"
+	"de Genestaux"
+	"de Groing"
+	"de Grossouvre"
+	"de La Baume"
+	"de La Boulaye"
+	"de La Vallière"
+	"de Magnoux"
+	"de Monestay"
+	"de Neufchaises"
+	"de Neuville"
+	"de Rochedragon"
+	"de Saint-Julien"
+	"de Troussebois"
+	"de Villaines"
+	"de Villars"
+	"de la Bussière"
+	"de la Roche-Aymon"
+	"du Gué"
+	"du Mas de l'Isle"
+	"du Peschin"
+}
+ship_names = {
+	"l'Ebreuil"
+	"l'Ygrande"
+	"le Barrais-Bussoles"
+	"le Beauvoir"
+	"le Bellerive"
+	"le Bessay"
+	"le Besson"
+	"le Bourbon-Lancy"
+	"le Bourbon-l'Archambaut"
+	"le Buxières"
+	"le Chantelle"
+	"le Chavroches"
+	"le Chevagne"
+	"le Châtelguyon"
+	"le Combronde"
+	"le Commentry"
+	"le Couleuvre"
+	"le Cressanges"
+	"le Cusset"
+	"le Cérilly"
+	"le Dompierre"
+	"le Gannat"
+	"le Jaligny"
+	"le Lapalisse"
+	"le Le Montet"
+	"le Marcillat"
+	"le Meaulne"
+	"le Monestier"
+	"le Montaigut"
+	"le Montcombroux"
+	"le Montluçon"
+	"le Montmarault"
+	"le Montord"
+	"le Moulins"
+	"le Neuilly-le-Réal"
+	"le Néris"
+	"le Pionsat"
+	"le Saint-Aubin-le-Monial"
+	"le Saint-Germain"
+	"le Saint-Hilaire"
+	"le Saint-Léon"
+	"le Saint-Pierre-Laval"
+	"le Saint-Pourçain"
+	"le Saint-Rémy"
+	"le Saint-Yorre"
+	"le Saint-Éloy"
+	"le Saint-Étienne-de-Vicq"
+	"le Souvigny"
+	"le Varennes"
+	"le Vichy"
+}
+army_names = {
+	"Armée de $PROVINCE$"
+	"Armée de Bourbon"
+	"Armée de Limagne"
+	"Armée de l'Allier"
+	"Armée de la Marche"
+	"Armée du Beaujolais"
+	"Armée du Bourbonnais"
+	"Armée du Forez"
+}

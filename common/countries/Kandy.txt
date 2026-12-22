@@ -1,0 +1,84 @@
+ck2_converter_generated = yes
+graphical_culture = muslimgfx
+color = { 43 148 246 }
+historical_idea_groups = {
+	trade_ideas
+	maritime_ideas
+	defensive_ideas
+	economic_ideas
+	religious_ideas
+	diplomatic_ideas
+	spy_ideas
+	administrative_ideas
+}
+historical_units = {
+	bhonsle_infantry
+	indian_archers
+	indian_arquebusier
+	indian_footsoldier
+	indian_shock_cavalry
+	maharathan_guerilla_warfare
+	reformed_mughal_musketeer
+	sikh_rifle
+	south_indian_musketeer
+	tipu_sultan_rocket
+}
+monarch_names = {
+	"Adila #0" = -1
+	"Aggabodhi #1" = 10
+	"Apaya #3" = 10
+	"Bahir #0" = 0
+	"Dahamsena #1" = 10
+	"Dappula #4" = 10
+	"Ertekin #1" = 10
+	"Hadana #2" = 10
+	"Hussayn #3" = 10
+	"Mahadeva #1" = 10
+	"Mahinda #2" = 10
+	"Mirza #0" = 0
+	"Mukhtar #0" = 0
+	"Muslihiddin #1" = 10
+	"Nugaya #1" = -1
+	"Nyawela #0" = -1
+	"Nîliyâr #1" = -1
+	"Padita #1" = 10
+	"Paymaneh #0" = -1
+	"Sa'daddin #1" = 10
+	"Sadhatissa #1" = 10
+	"Sadiq #1" = 10
+	"Sholah #0" = -1
+	"Sidata #1" = 10
+	"Sulayman #1" = 10
+	"Udaya #0" = 0
+	"Uways #1" = 10
+	"Viranarendra #2" = 10
+}
+leader_names = {
+	"Atapattu"
+	"Chandana"
+	"Jayaratne"
+	"Jayawardene"
+	"Kalpage"
+	"Pushpakumara"
+	"Ranga"
+	"Ratnayake"
+	"Thilakaratne"
+	"Tillekaratne"
+}
+ship_names = {
+	"Anaradhapura"
+	"Anula"
+	"Jaffna"
+	"Kandy"
+	"Mahaweli"
+	"Mannar"
+	"Nil Manel"
+	"Palk"
+	"Pidurutalagala"
+	"Siddhartha"
+	"Sigiriya"
+	"Sinharaja"
+	"Sirimavo"
+	"Sri Maha Bodhi"
+	"Sri Pada"
+}

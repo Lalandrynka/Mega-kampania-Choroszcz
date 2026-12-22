@@ -1,0 +1,24 @@
+ck2_converter_generated = yes
+graphical_culture = westerngfx
+color = { 57 57 40 }
+monarch_names = {
+	"Anastasio #0" = 0
+	"Antonio #0" = 0
+	"Aurelio #0" = 0
+	"Ausonio #0" = 0
+	"Barnaba #0" = 0
+	"Bianca #0" = -1
+	"Cecilia #0" = -1
+	"Constanza #0" = -1
+	"Eleonora #0" = -1
+	"Francesca #0" = -1
+	"Lucinetta #0" = -1
+	"Mariano #0" = 0
+	"Marino #0" = 0
+	"Pagano #0" = 0
+	"Paolo #0" = 0
+	"Patrizia #0" = -1
+	"Ruggiero #0" = 0
+	"Sebastiano #0" = 0
+	"Tomasina #0" = -1
+}

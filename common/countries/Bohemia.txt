@@ -1,0 +1,131 @@
+ck2_converter_generated = yes
+graphical_culture = easterngfx
+color = { 161 139 40 }
+revolutionary_colors = { 0 4 15 }
+historical_idea_groups = {
+	economic_ideas
+	defensive_ideas
+	diplomatic_ideas
+	offensive_ideas
+	innovativeness_ideas
+	quantity_ideas
+	administrative_ideas
+	religious_ideas
+}
+historical_units = {
+	austrian_grenzer
+	austrian_hussar
+	austrian_jaeger
+	austrian_tercio
+	austrian_white_coat
+	dutch_maurician
+	mixed_order_infantry
+	napoleonic_lancers
+	napoleonic_square
+	open_order_cavalry
+	swiss_landsknechten
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+}
+monarch_names = {
+	"Alarico #0" = 0
+	"Anakan #0" = 0
+	"Anna #0" = -1
+	"Arsenio #0" = 0
+	"Boleslaw #9" = 10
+	"Demid #0" = 0
+	"Dobrogost #2" = 10
+	"Dobroslava #0" = -1
+	"Fedot #0" = 0
+	"Geira #0" = -1
+	"Gleb #0" = 0
+	"Igor #2" = 10
+	"Jaroslaw #1" = 10
+	"Liubava #0" = -1
+	"Markéta #0" = -1
+	"Mitrofan #1" = 10
+	"Nikodemos #0" = 0
+	"Olena #0" = -1
+	"Przybyslaw #0" = 0
+	"Radoslav #2" = 10
+	"Rogneda #0" = -1
+	"Rostislava #0" = -1
+	"Ruslan #1" = 10
+	"Sudislav #1" = 10
+	"Sviatopolk #5" = 10
+	"Sviatoslav #0" = 0
+	"Ulita #0" = -1
+	"Violante #0" = -1
+	"Vladislav #0" = 0
+	"Vysheslav #0" = 0
+	"Witosz #1" = 10
+	"Yaropolk #1" = 10
+	"Zdravoslav #1" = 10
+}
+leader_names = {
+	"Berka"
+	"Capek"
+	"Harant"
+	"Jiskra"
+	"Kaspar"
+	"Kolowrat"
+	"Mansfeld"
+	"Purkyne"
+	"Píka"
+	"Reiner"
+	"Schwarzenberg"
+	"Sokol"
+	"Syrový"
+	"Thurn"
+	"Velen"
+	"Veliký"
+	"Zajíc"
+	"Zelezný"
+	"z Brandýsa"
+	"z Falkensteina"
+	"z Husi"
+	"z Mitrovic"
+	"z Otradovic"
+	"z Pardubic"
+	"z Polzic"
+	"z Rozmberka"
+	"z Rozmitálu"
+	"z Vartemberka"
+	"z Veleslavína"
+	"ze Lvovic"
+	"ze Svamberka"
+	"ze Zerotína"
+}
+ship_names = {
+	"Bystrý"
+	"Cechy"
+	"Ctirad"
+	"Hvezda"
+	"Jan Hus"
+	"Jan Zizka"
+	"Kníze Bretislav"
+	"Král Boleslav"
+	"Král Karel"
+	"Král Premysl"
+	"Libuse"
+	"Morava"
+	"Nejsvetejsí Trojice"
+	"Neporazitelný"
+	"Odvázný"
+	"Orel"
+	"Panna Maria Vitezná"
+	"Premysl Orac"
+	"Prokop Holý"
+	"Rychlý"
+	"Sipka"
+	"Slezsko"
+	"Sokol"
+	"Svatá Anezká"
+	"Svatá Ludmila"
+	"Svatý Jan Nepomucký"
+	"Svatý Jirí"
+	"Svatý Mikulás"
+	"Svatý Vaclav"
+}
+preferred_religion = protestant

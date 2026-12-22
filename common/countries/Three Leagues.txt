@@ -1,0 +1,111 @@
+ck2_converter_generated = yes
+graphical_culture = westerngfx
+color = { 153 240 182 }
+revolutionary_colors = { 9 5 8 }
+historical_idea_groups = {
+	administrative_ideas
+	plutocracy_ideas
+	trade_ideas
+	defensive_ideas
+	economic_ideas
+	expansion_ideas
+	quality_ideas
+	innovativeness_ideas
+}
+historical_units = {
+	austrian_grenzer
+	austrian_hussar
+	austrian_jaeger
+	austrian_tercio
+	austrian_white_coat
+	halberd_infantry
+	mixed_order_infantry
+	napoleonic_lancers
+	napoleonic_square
+	open_order_cavalry
+	swiss_landsknechten
+	western_medieval_knights
+	western_men_at_arms
+}
+monarch_names = {
+	"Abdullah #1" = 10
+	"Adalgisa #1" = -1
+	"Adone #1" = 10
+	"Adriana #0" = -1
+	"Alcide #1" = 10
+	"Alessio #1" = 10
+	"Annibale #0" = 0
+	"Arnolfo #0" = 0
+	"Aurelia #0" = -1
+	"Bertoldo #0" = 0
+	"Borso #1" = 10
+	"Davide #1" = 10
+	"Doménico #1" = 10
+	"Dyre #1" = 10
+	"Ermenegildo #0" = 0
+	"Gabrino #1" = 10
+	"Giovanna #1" = -1
+	"Grimald #1" = 10
+	"Iacopo #0" = 0
+	"Ippolita #1" = -1
+	"Isnardo #0" = 0
+	"Ludolf #1" = 10
+	"Manfredo #0" = 0
+	"Marino #0" = 0
+	"Obizzino #0" = 0
+	"Ofeig #1" = 10
+	"Severo #1" = 10
+	"Simone #2" = 10
+	"Sofia #0" = -1
+	"Valdemar #1" = 10
+}
+leader_names = {
+	"Aebi"
+	"Amman"
+	"Bischofberger"
+	"Blank"
+	"Blies"
+	"Brugger"
+	"Combe"
+	"Eugster"
+	"Frei"
+	"Frisch"
+	"Gasenzer"
+	"Grüneisen"
+	"Heberlin"
+	"Helberingen"
+	"Hertzler"
+	"Hiltbrand"
+	"Honegger"
+	"Luz"
+	"Miller"
+	"Munzinger"
+	"Oberholzer"
+	"Schwendimann"
+	"Spörri"
+	"Vogt"
+	"Wächter"
+	"Zumbach"
+	"von Baltharsar"
+	"von Hasseln"
+}
+ship_names = {
+	"Berne"
+	"Dufour"
+	"Glarus"
+	"Inn"
+	"Lucerne"
+	"Rhein"
+	"Rhöne"
+	"Schwyz"
+	"Ticino"
+	"Unterwalden"
+	"Uri"
+	"Wilhelm Tell"
+	"Zug"
+	"Zürich"
+}
+army_names = {
+	"Armee von $PROVINCE$"
+}
+preferred_religion = reformed

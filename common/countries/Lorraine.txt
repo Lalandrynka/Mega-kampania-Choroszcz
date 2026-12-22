@@ -1,0 +1,103 @@
+ck2_converter_generated = yes
+graphical_culture = westerngfx
+color = { 115 142 205 }
+revolutionary_colors = { 8 1 8 }
+historical_idea_groups = {
+	defensive_ideas
+	trade_ideas
+	economic_ideas
+	diplomatic_ideas
+	innovativeness_ideas
+	offensive_ideas
+	spy_ideas
+	religious_ideas
+}
+historical_units = {
+	austrian_grenzer
+	austrian_hussar
+	austrian_tercio
+	austrian_white_coat
+	dutch_maurician
+	french_impulse
+	mixed_order_infantry
+	napoleonic_lancers
+	napoleonic_square
+	open_order_cavalry
+	prussian_uhlan
+	swiss_landsknechten
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+}
+monarch_names = {
+	"Abbondanzio #0" = 0
+	"Aldedramn #2" = 10
+	"Alessio #1" = 10
+	"Alighiero #0" = 0
+	"Alvise #0" = 0
+	"Anastasia #1" = -1
+	"Ansfrid #1" = 10
+	"Antoine #1" = 10
+	"Antonio #2" = 10
+	"Atenolfo #0" = 0
+	"Ausilia #1" = -1
+	"Bernabò #1" = 10
+	"Biagio #0" = 0
+	"Clovis #1" = 10
+	"Demetrio #0" = 0
+	"Ezio #0" = 0
+	"Federigo #1" = 10
+	"Fosca #0" = -1
+	"Fulcari #2" = 10
+	"Gherardo #0" = 0
+	"Gilberto #1" = 10
+	"Gregorio #1" = 10
+	"Isabella #0" = -1
+	"Karl #2" = 10
+	"Landolfo #2" = 10
+	"Lazzaro #1" = 10
+	"Leonide #1" = -1
+	"Mariana #0" = -1
+	"Marietta #0" = -1
+	"Matteo #1" = 10
+	"Niebelung #1" = 10
+	"Nino #1" = 10
+	"Pagano #0" = 0
+	"Ratchis #1" = 10
+	"Rathar #1" = 10
+	"Rothard #1" = 10
+	"Sebastiano #0" = 0
+	"Svanhildr #1" = -1
+	"Vulvari #1" = 10
+	"Welf #1" = 10
+}
+leader_names = {
+	"Bickling"
+	"Braun"
+	"Detemple"
+	"Fent"
+	"Feyerabend"
+	"Forthober"
+	"Freymuth"
+	"Kathrein"
+	"Krogloth"
+	"Limburg"
+	"Neubert"
+	"Oberlothringen"
+	"Wolferseder"
+	"von Elsass"
+}
+ship_names = {
+	"Toul"
+	"l'Empereur Lothaire"
+	"le Barrois"
+	"le Bera"
+	"le Lorraine"
+	"le Metz"
+	"le René II de Lorraine"
+	"le Scoc"
+	"le Sekjan"
+	"le Skirmjan"
+	"le Verdun"
+	"le Warding"
+}

@@ -1,0 +1,170 @@
+ck2_converter_generated = yes
+graphical_culture = westerngfx
+color = { 166 68 72 }
+revolutionary_colors = { 4 8 4 }
+historical_idea_groups = {
+	maritime_ideas
+	quantity_ideas
+	religious_ideas
+	trade_ideas
+	naval_ideas
+	economic_ideas
+	innovativeness_ideas
+	offensive_ideas
+}
+historical_units = {
+	austrian_grenzer
+	austrian_hussar
+	austrian_jaeger
+	austrian_tercio
+	austrian_white_coat
+	french_caracolle
+	mixed_order_infantry
+	napoleonic_lancers
+	napoleonic_square
+	open_order_cavalry
+	spanish_tercio
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+}
+monarch_names = {
+	"Abd-al-Rahman #1" = 10
+	"Abdul #2" = 10
+	"Abdullah #1" = 10
+	"Agila #1" = 10
+	"Alda #0" = -1
+	"Ali #1" = 10
+	"Alim #1" = 10
+	"Arnolfo #0" = 0
+	"Berenice #1" = -1
+	"Bernabò #1" = 10
+	"Bilal #0" = 0
+	"Cosimo #0" = 0
+	"Dora #0" = -1
+	"Drzislav #0" = 0
+	"Gerardo #0" = 0
+	"Gundemar #1" = 10
+	"Husam #1" = 10
+	"Husayn #1" = 10
+	"Hysing #1" = 10
+	"Jacopo #0" = 0
+	"Khaireddin #1" = 10
+	"Khalil #3" = 10
+	"Knut #1" = 10
+	"Liuvericho #1" = 10
+	"Livia #0" = -1
+	"Luca #0" = 0
+	"Lucio #0" = 0
+	"Lucrezia #0" = -1
+	"Lupo #1" = 10
+	"Nils #1" = 10
+	"Nunno #1" = 10
+	"Ordonno #2" = 10
+	"Radul #0" = 0
+	"Ramadan #2" = 10
+	"Sa'd #1" = 10
+	"Sa'daddin #3" = 10
+	"Sajida #0" = -1
+	"Secondotto #0" = 0
+	"Serafino #0" = 0
+	"Shaiban #1" = 10
+	"Shujah #2" = 10
+	"Sibylla #0" = -1
+	"Sæmundr #1" = 10
+	"Toste #1" = 10
+	"Ubayd #1" = 10
+	"Ugolino #0" = 0
+	"Uways #1" = 10
+	"Wenjie #0" = 0
+	"Wifredo #1" = 10
+}
+leader_names = {
+	"Amic"
+	"Arbués"
+	"Balaguer"
+	"Barceló"
+	"Berguedà"
+	"Bielsa"
+	"Cajal"
+	"Colom"
+	"Domènec"
+	"Fernández de Hijar"
+	"Ferrer"
+	"Folc de Cardona"
+	"Franco"
+	"Galindo"
+	"Gil de Biedma"
+	"Gisbert"
+	"Loaisa"
+	"Martorell"
+	"Monteagudo"
+	"Muntaner"
+	"Oliva"
+	"Ordovás"
+	"Peña"
+	"Piquer"
+	"Pérez de Coloma"
+	"Ripoll"
+	"Sastre"
+	"Vallès"
+	"Veldrán"
+	"Vilamarí"
+	"Villarroya"
+	"d'Aragó"
+	"d'Empúries"
+	"d'Ixer"
+	"d'Ors"
+	"d'Urgell"
+	"d'Àustria"
+	"de Alagón"
+	"de Ayerbe"
+	"de Belchite"
+	"de Borja"
+	"de Cabrera"
+	"de Gotor"
+	"de Guimerà"
+	"de Gurrea"
+	"de Luna"
+	"de Montcada"
+	"de Requesens"
+	"de Ripperdá"
+	"de Zaporta"
+	"de la Riba"
+}
+ship_names = {
+	"Blanca Aurora"
+	"Falcó"
+	"Flama"
+	"La Bonaventura"
+	"La Garsa"
+	"La Gasela"
+	"La Reial"
+	"Lleona"
+	"Magnana"
+	"Sant Ambrós"
+	"Sant Antoni"
+	"Sant Bernat"
+	"Sant Climent"
+	"Sant Francesc"
+	"Sant Gabriel"
+	"Sant Jacob"
+	"Sant Joan Evangelista"
+	"Sant Jordi"
+	"Sant Miquel"
+	"Sant Pere de Roma"
+	"Sant Víctor"
+	"Santa Bàrbara"
+	"Santa Caterina"
+	"Santa Coloma"
+	"Santa Creu"
+	"Santa Eulàlia"
+	"Santa Magdalena"
+	"Santa Maria"
+	"Santa Ventura"
+	"Santa Ágata"
+	"Trinitat"
+}
+army_names = {
+	"Terç de $PROVINCE$"
+}

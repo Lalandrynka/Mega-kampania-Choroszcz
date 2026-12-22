@@ -1,0 +1,71 @@
+pagan = {
+	norse_pagan_reformed = {
+		icon = 21
+		color = { 191 191 191 }
+		country = {
+			
+
+		shock_damage = 0.1
+	
+
+		stability_cost_modifier = -0.1
+		global_unrest = -1
+	
+
+		naval_morale = 0.1
+	
+		}
+		province = {
+			
+		}
+				country_as_secondary = {
+			
+
+		stability_cost_modifier = -0.1
+	
+
+		naval_morale = 0.1
+	
+		}
+		
+		personal_deity = yes
+	
+		
+		heretic = {  OLD_NORSE  }
+	}
+	slavic_pagan_reformed = {
+		icon = 55
+		color = { 217 186 102 }
+		country = {
+			
+
+		fort_maintenance_modifier = -0.1
+	
+
+		culture_conversion_cost = -0.15
+	
+
+		global_tax_modifier = 0.1
+	
+		}
+		province = {
+			
+
+		local_defensiveness = 0.1
+	
+		}
+				country_as_secondary = {
+			
+
+		culture_conversion_cost = -0.15
+	
+
+		global_tax_modifier = 0.1
+	
+		}
+		
+		
+		heretic = {  OLD_SLAVIC  }
+	}
+	
+}

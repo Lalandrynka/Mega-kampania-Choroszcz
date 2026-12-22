@@ -1,0 +1,21 @@
+capital = 1
+primary_culture = swedish
+religion = slavic_pagan_reformed
+technology_group = western
+
+
+government = republic
+
+
+1444.11.11 = {
+add_government_reform = merchant_republic
+republican_tradition = 60
+}
+1444.11.11{
+monarch = {
+		name = "Antonio Venier"
+		adm = 2
+		dip = 2
+		mil = 3
+	}
+}

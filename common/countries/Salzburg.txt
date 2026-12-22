@@ -1,0 +1,102 @@
+ck2_converter_generated = yes
+graphical_culture = westerngfx
+color = { 129 109 9 }
+revolutionary_colors = { 8 1 16 }
+historical_idea_groups = {
+	defensive_ideas
+	religious_ideas
+	offensive_ideas
+	economic_ideas
+	spy_ideas
+	innovativeness_ideas
+	trade_ideas
+	diplomatic_ideas
+}
+historical_units = {
+	austrian_grenzer
+	austrian_hussar
+	austrian_jaeger
+	austrian_tercio
+	austrian_white_coat
+	dutch_maurician
+	mixed_order_infantry
+	napoleonic_lancers
+	napoleonic_square
+	open_order_cavalry
+	swiss_landsknechten
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+}
+monarch_names = {
+	"Adriano #1" = 10
+	"Agostina #0" = -1
+	"Agostino #0" = 0
+	"Anastasia #1" = -1
+	"Antonia #0" = -1
+	"Aurelio #0" = 0
+	"Battista #1" = 10
+	"Borso #1" = 10
+	"Buonconte #0" = 0
+	"Cangrande #0" = 0
+	"Carola #0" = -1
+	"Cassio #0" = 0
+	"Claudia #0" = -1
+	"Clorinda #0" = -1
+	"Cosimo #0" = 0
+	"Costanzo #0" = 0
+	"Enrico #1" = 10
+	"Fagulf #1" = 10
+	"Fresco #0" = 0
+	"Giovanna #0" = -1
+	"Ippolito #0" = 0
+	"Jacopo #0" = 0
+	"Karl #1" = 10
+	"Leofgifu #1" = -1
+	"Livia #0" = -1
+	"Luca #1" = 10
+	"Nicola #1" = 10
+	"Pietro #1" = 10
+	"Renata #1" = -1
+	"Roberto #3" = 10
+	"Serafino #0" = 0
+	"Severo #3" = 10
+	"Sinibaldo #1" = 10
+	"Swithelm #1" = 10
+}
+leader_names = {
+	"Aigner"
+	"Amanshauser"
+	"Burgstaller"
+	"Bäck"
+	"Doppler"
+	"Feiersinger"
+	"Gruber"
+	"Macheiner"
+	"Maislinger"
+	"Mayer"
+	"Mohr"
+	"Rendl"
+	"Rohracher"
+	"Scharl"
+	"Schönswetter"
+	"Trakl"
+	"Waggerl"
+	"Witzigmann"
+}
+ship_names = {
+	"Dachstein"
+	"Gmunden"
+	"Hallein"
+	"Hallstatt"
+	"Hochkönig"
+	"Lungau"
+	"Pinzgau"
+	"Pongau"
+	"Salzach"
+	"Tennengau"
+}
+army_names = {
+	"Armee von $PROVINCE$"
+	"Erzbischofliche Garde"
+}

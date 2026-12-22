@@ -1,0 +1,95 @@
+ck2_converter_generated = yes
+graphical_culture = muslimgfx
+color = { 60 123 65 }
+revolutionary_colors = { 9 6 4 }
+historical_idea_groups = {
+	trade_ideas
+	maritime_ideas
+	defensive_ideas
+	economic_ideas
+	religious_ideas
+	diplomatic_ideas
+	spy_ideas
+	administrative_ideas
+}
+historical_units = {
+	bhonsle_infantry
+	indian_archers
+	indian_arquebusier
+	indian_footsoldier
+	indian_shock_cavalry
+	maharathan_guerilla_warfare
+	reformed_mughal_musketeer
+	sikh_rifle
+	south_indian_musketeer
+	tipu_sultan_rocket
+}
+monarch_names = {
+	"Abdul-Qadir #0" = 0
+	"Aggabodhi #1" = 10
+	"Apaya #2" = 10
+	"Dappula #3" = 10
+	"Dharmasoka #0" = 0
+	"Ghalib #0" = 0
+	"Hadana #2" = 10
+	"Hussayn #3" = 10
+	"Jagattunga #0" = 0
+	"Jibril #0" = 0
+	"Khaireddin #1" = 10
+	"Khalil #0" = 0
+	"Kutameratiruvatikal #1" = 10
+	"Kôpperuñcimman #0" = 0
+	"Madhura #0" = 0
+	"Mahadeva #1" = 10
+	"Mahinda #5" = 10
+	"Mirza #1" = 10
+	"Mukhtar #1" = 10
+	"Musa #2" = 10
+	"Muslihiddin #1" = 10
+	"Nasr #0" = 0
+	"Padita #1" = 10
+	"Rangraj #0" = 0
+	"Ratana #1" = 10
+	"Sa'daddin #1" = 10
+	"Sadhatissa #1" = 10
+	"Sadiq #1" = 10
+	"Sajida #0" = -1
+	"Shamir #0" = 0
+	"Shokouh #0" = -1
+	"Sidata #1" = 10
+	"Singhana #0" = 0
+	"Tanaz #0" = -1
+	"Vikrama #1" = 10
+	"Vimaladharma #1" = 10
+	"Viranarendra #2" = 10
+	"Yasmin #0" = -1
+}
+leader_names = {
+	"Atapattu"
+	"Chandana"
+	"Jayaratne"
+	"Jayawardene"
+	"Kalpage"
+	"Pushpakumara"
+	"Ranga"
+	"Ratnayake"
+	"Thilakaratne"
+	"Tillekaratne"
+}
+ship_names = {
+	"Anaradhapura"
+	"Anula"
+	"Jaffna"
+	"Kandy"
+	"Mahaweli"
+	"Mannar"
+	"Nil Manel"
+	"Palk"
+	"Pidurutalagala"
+	"Siddhartha"
+	"Sigiriya"
+	"Sinharaja"
+	"Sirimavo"
+	"Sri Maha Bodhi"
+	"Sri Pada"
+}

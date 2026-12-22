@@ -1,0 +1,105 @@
+ck2_converter_generated = yes
+graphical_culture = muslimgfx
+color = { 191 68 86 }
+historical_idea_groups = {
+	religious_ideas
+	defensive_ideas
+	trade_ideas
+	offensive_ideas
+	influence_ideas
+	diplomatic_ideas
+	quantity_ideas
+	economic_ideas
+}
+historical_units = {
+	ali_bey_reformed_infantry
+	mamluk_archer
+	mamluk_cavalry_charge
+	mamluk_duel
+	mamluk_musket_charge
+	muslim_dragoon
+	muslim_mass_infantry
+}
+monarch_names = {
+	"Abdul-Gafur #2" = 10
+	"Abdul-Jaleel #4" = 10
+	"Abdul-Qadir #0" = 0
+	"Abdul-Wahab #0" = 0
+	"Abu-Bakr #0" = 0
+	"Al-Mansur #1" = 10
+	"Ali #1" = 10
+	"Fadil #1" = 10
+	"Fadl #1" = 10
+	"Ghalib #0" = 0
+	"Hasan #1" = 10
+	"Ismail #1" = 10
+	"Jabir #0" = 0
+	"Jalil #1" = 10
+	"Khaireddin #2" = 10
+	"Khnau #0" = -1
+	"Lanying #0" = -1
+	"Lize #0" = -1
+	"Mahdi #1" = 10
+	"Mansur #0" = 0
+	"Maryam #0" = -1
+	"Muhammad #0" = 0
+	"Mukhtar #1" = 10
+	"Najib #1" = 10
+	"Nasr #1" = 10
+	"Nizam #1" = 10
+	"Otqan #0" = -1
+	"Pajro #0" = 0
+	"Parand #0" = -1
+	"Paymaneh #0" = -1
+	"Qawurd #0" = 0
+	"Qusayy #2" = 10
+	"Reshawna #0" = -1
+	"Sa'daddin #1" = 10
+	"Saghar #0" = -1
+	"Sahba #0" = -1
+	"Sami #0" = 0
+	"Semeah #0" = -1
+	"Shahrbano #0" = -1
+	"Shamir #0" = 0
+	"Shararah #0" = -1
+	"Shu #0" = -1
+	"Simin #0" = -1
+	"Sulayman #3" = 10
+	"Suzhen #0" = -1
+	"Ubayd #1" = 10
+	"Yahya #0" = 0
+	"Yanyan #0" = -1
+	"Yunu #0" = -1
+	"Zeyd #2" = 10
+	"Zhonghua #0" = -1
+}
+leader_names = {
+	"Abbas"
+	"Chammas"
+	"Farhat"
+	"Hammoud"
+	"Ibrahim"
+	"Khalil"
+	"Mansour"
+	"Saleh"
+	"Taleb"
+	"Youssef"
+}
+ship_names = {
+	"Harrat Al-Buqum"
+	"Harrat Al-Kishb"
+	"Harrat Hadan"
+	"Harrat Khaybar"
+	"Harrat Kurama"
+	"Harrat Nawasif"
+	"Harrat Rahat"
+	"Harrat al-Unayyir"
+	"Hijaz"
+	"Jabal Abu Hasan"
+	"Jabal Baydan"
+	"Jabal Sawda"
+	"Jabal al-Jurayrah"
+	"Jeddah"
+	"Mecca"
+	"Medina"
+}

@@ -1,0 +1,2270 @@
+
+#----------- Sandomierz Fortress -----------
+wonder_fortress_15 = {
+	start = 259
+
+	date = 1238.2.0
+
+	time = {
+		 months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = no
+
+	move_days_per_unit_distance = 2
+
+	starting_tier = 1
+
+	type = monument
+
+	build_trigger = {
+		
+	}
+
+	on_built = {
+		
+	}
+
+	on_destroyed = {
+		
+	}
+
+	can_use_modifiers_trigger = {
+		
+	}
+
+	can_upgrade_trigger = {
+		
+	}
+
+	keep_trigger = {
+		
+	}
+
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+			local_defensiveness = 0.05
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			caravan_power = 0
+			global_spy_defence = 0
+			infantry_power = 0
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+			
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		province_modifiers = {
+			local_defensiveness = 0.2
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			caravan_power = 0.1
+			global_spy_defence = 0.1
+			infantry_power = 0.05
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+			
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 240
+		}
+
+		cost_to_upgrade = {
+			factor = 3500
+		}
+
+		province_modifiers = {
+			local_defensiveness = 0.33
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			caravan_power = 0.2
+			global_spy_defence = 0.2
+			infantry_power = 0.1
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+			
+		}
+	}
+
+	tier_3 = {
+		upgrade_time = {
+			months = 480
+		}
+
+		cost_to_upgrade = {
+			factor = 7000
+		}
+
+		province_modifiers = {
+			local_defensiveness = 0.33
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			caravan_power = 0.3
+			global_spy_defence = 0.25
+			infantry_power = 0.15
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+			
+		}
+	}
+}
+
+#-----------------------------
+
+
+#----------- Uniwersytet im. Anakana -----------
+wonder_university_8 = {
+	start = 262
+
+	date = 995.4.6
+
+	time = {
+		 months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = no
+
+	move_days_per_unit_distance = 2
+
+	starting_tier = 3
+
+	type = monument
+
+	build_trigger = {
+		OR = {
+			 NOT = { OWNER = { has_reform = steppe_horde } } 
+	}
+	}
+
+	on_built = {
+		
+	}
+
+	on_destroyed = {
+		
+	}
+
+	can_use_modifiers_trigger = {
+		OR = {
+			 NOT = { OWNER = { has_reform = steppe_horde } } 
+	}
+	}
+
+	can_upgrade_trigger = {
+		OR = {
+			 NOT = { OWNER = { has_reform = steppe_horde } } 
+	}
+	}
+
+	keep_trigger = {
+		
+	}
+
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			adm_tech_cost_modifier = 0
+			caravan_power = 0
+			idea_cost = 0
+			technology_cost = 0
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+			
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			adm_tech_cost_modifier = -0.05
+			caravan_power = 0.1
+			idea_cost = -0.1
+			technology_cost = -0.05
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+			
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 240
+		}
+
+		cost_to_upgrade = {
+			factor = 3500
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			adm_tech_cost_modifier = -0.1
+			caravan_power = 0.2
+			idea_cost = -0.15
+			technology_cost = -0.1
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+			
+		}
+	}
+
+	tier_3 = {
+		upgrade_time = {
+			months = 480
+		}
+
+		cost_to_upgrade = {
+			factor = 7000
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			adm_tech_cost_modifier = -0.2
+			caravan_power = 0.3
+			idea_cost = -0.2
+			technology_cost = -0.1
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+			
+		}
+	}
+}
+
+#-----------------------------
+
+
+#----------- Grand Palace of Praha -----------
+wonder_palace_9 = {
+	start = 266
+
+	date = 1047.6.0
+
+	time = {
+		 months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = no
+
+	move_days_per_unit_distance = 2
+
+	starting_tier = 3
+
+	type = monument
+
+	build_trigger = {
+		
+	}
+
+	on_built = {
+		
+	}
+
+	on_destroyed = {
+		
+	}
+
+	can_use_modifiers_trigger = {
+		
+	}
+
+	can_upgrade_trigger = {
+		
+	}
+
+	keep_trigger = {
+		
+	}
+
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			advisor_cost = 0
+			advisor_pool = 0
+			caravan_power = 0
+			culture_conversion_cost = 0
+			heir_chance = 0
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+			
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			advisor_cost = -0.1
+			advisor_pool = 0
+			caravan_power = 0.1
+			culture_conversion_cost = -0.1
+			heir_chance = 0.5
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+			
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 240
+		}
+
+		cost_to_upgrade = {
+			factor = 3500
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			advisor_cost = -0.2
+			advisor_pool = 1
+			caravan_power = 0.2
+			culture_conversion_cost = -0.2
+			heir_chance = 1
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+			
+		}
+	}
+
+	tier_3 = {
+		upgrade_time = {
+			months = 480
+		}
+
+		cost_to_upgrade = {
+			factor = 7000
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			advisor_cost = -0.25
+			advisor_pool = 1
+			caravan_power = 0.3
+			culture_conversion_cost = -0.25
+			heir_chance = 1
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+			
+		}
+	}
+}
+
+#-----------------------------
+
+
+#----------- Library of Wlodzimierz -----------
+wonder_library_19 = {
+	start = 279
+
+	date = 1331.8.22
+
+	time = {
+		 months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = yes
+
+	move_days_per_unit_distance = 2
+
+	starting_tier = 0
+
+	type = monument
+
+	build_trigger = {
+		OR = {
+			 NOT = { OWNER = { has_reform = steppe_horde } } 
+	}
+	}
+
+	on_built = {
+		
+	}
+
+	on_destroyed = {
+		
+	}
+
+	can_use_modifiers_trigger = {
+		OR = {
+			 NOT = { OWNER = { has_reform = steppe_horde } } 
+	}
+	}
+
+	can_upgrade_trigger = {
+		OR = {
+			 NOT = { OWNER = { has_reform = steppe_horde } } 
+	}
+	}
+
+	keep_trigger = {
+		
+	}
+
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			governing_capacity_modifier = 0
+			idea_cost = 0
+			technology_cost = 0
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			governing_capacity_modifier = 0.05
+			idea_cost = -0.1
+			technology_cost = -0.05
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 240
+		}
+
+		cost_to_upgrade = {
+			factor = 3500
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			governing_capacity_modifier = 0.1
+			idea_cost = -0.15
+			technology_cost = -0.1
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+		}
+	}
+
+	tier_3 = {
+		upgrade_time = {
+			months = 480
+		}
+
+		cost_to_upgrade = {
+			factor = 7000
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			governing_capacity_modifier = 0.15
+			idea_cost = -0.2
+			technology_cost = -0.1
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+		}
+	}
+}
+
+#-----------------------------
+
+
+#----------- Grand University of Novgorod -----------
+wonder_university_13 = {
+	start = 310
+
+	date = 1154.11.29
+
+	time = {
+		 months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = no
+
+	move_days_per_unit_distance = 2
+
+	starting_tier = 2
+
+	type = monument
+
+	build_trigger = {
+		OR = {
+			 NOT = { OWNER = { has_reform = steppe_horde } } 
+	}
+	}
+
+	on_built = {
+		
+	}
+
+	on_destroyed = {
+		
+	}
+
+	can_use_modifiers_trigger = {
+		OR = {
+			 NOT = { OWNER = { has_reform = steppe_horde } } 
+	}
+	}
+
+	can_upgrade_trigger = {
+		OR = {
+			 NOT = { OWNER = { has_reform = steppe_horde } } 
+	}
+	}
+
+	keep_trigger = {
+		
+	}
+
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			adm_tech_cost_modifier = 0
+			caravan_power = 0
+			embracement_cost = 0
+			idea_cost = 0
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+			
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			adm_tech_cost_modifier = -0.05
+			caravan_power = 0.1
+			embracement_cost = -0.1
+			idea_cost = -0.1
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+			
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 240
+		}
+
+		cost_to_upgrade = {
+			factor = 3500
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			adm_tech_cost_modifier = -0.1
+			caravan_power = 0.2
+			embracement_cost = -0.2
+			idea_cost = -0.15
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+			
+		}
+	}
+
+	tier_3 = {
+		upgrade_time = {
+			months = 480
+		}
+
+		cost_to_upgrade = {
+			factor = 7000
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			adm_tech_cost_modifier = -0.2
+			caravan_power = 0.3
+			embracement_cost = -0.3
+			idea_cost = -0.2
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+			
+		}
+	}
+}
+
+#-----------------------------
+
+
+#----------- Damashq Library -----------
+wonder_library_14 = {
+	start = 382
+
+	date = 1205.1.24
+
+	time = {
+		 months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = yes
+
+	move_days_per_unit_distance = 2
+
+	starting_tier = 1
+
+	type = monument
+
+	build_trigger = {
+		OR = {
+			 NOT = { OWNER = { has_reform = steppe_horde } } 
+	}
+	}
+
+	on_built = {
+		
+	}
+
+	on_destroyed = {
+		
+	}
+
+	can_use_modifiers_trigger = {
+		OR = {
+			 NOT = { OWNER = { has_reform = steppe_horde } } 
+	}
+	}
+
+	can_upgrade_trigger = {
+		OR = {
+			 NOT = { OWNER = { has_reform = steppe_horde } } 
+	}
+	}
+
+	keep_trigger = {
+		
+	}
+
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			idea_cost = 0
+			innovativeness_gain = 0
+			technology_cost = 0
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			idea_cost = -0.1
+			innovativeness_gain = 0.25
+			technology_cost = -0.05
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 240
+		}
+
+		cost_to_upgrade = {
+			factor = 3500
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			idea_cost = -0.15
+			innovativeness_gain = 0.5
+			technology_cost = -0.1
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+		}
+	}
+
+	tier_3 = {
+		upgrade_time = {
+			months = 480
+		}
+
+		cost_to_upgrade = {
+			factor = 7000
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			idea_cost = -0.2
+			innovativeness_gain = 1
+			technology_cost = -0.1
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+		}
+	}
+}
+
+#-----------------------------
+
+
+#----------- Grand Keep of Dunhuang -----------
+wonder_fortress_11 = {
+	start = 708
+
+	date = 1135.10.8
+
+	time = {
+		 months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = no
+
+	move_days_per_unit_distance = 2
+
+	starting_tier = 3
+
+	type = monument
+
+	build_trigger = {
+		
+	}
+
+	on_built = {
+		
+	}
+
+	on_destroyed = {
+		
+	}
+
+	can_use_modifiers_trigger = {
+		
+	}
+
+	can_upgrade_trigger = {
+		
+	}
+
+	keep_trigger = {
+		
+	}
+
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+			local_defensiveness = 0.05
+			
+		}
+
+		area_modifier = {
+			local_development_cost = 0
+			local_friendly_movement_speed = 0
+			
+		}
+
+		country_modifiers = {
+			global_spy_defence = 0
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+			
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		province_modifiers = {
+			local_defensiveness = 0.2
+			
+		}
+
+		area_modifier = {
+			local_development_cost = -0.1
+			local_friendly_movement_speed = 0.1
+			
+		}
+
+		country_modifiers = {
+			global_spy_defence = 0.1
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+			
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 240
+		}
+
+		cost_to_upgrade = {
+			factor = 3500
+		}
+
+		province_modifiers = {
+			local_defensiveness = 0.33
+			
+		}
+
+		area_modifier = {
+			local_development_cost = -0.15
+			local_friendly_movement_speed = 0.2
+			
+		}
+
+		country_modifiers = {
+			global_spy_defence = 0.2
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+			
+		}
+	}
+
+	tier_3 = {
+		upgrade_time = {
+			months = 480
+		}
+
+		cost_to_upgrade = {
+			factor = 7000
+		}
+
+		province_modifiers = {
+			local_defensiveness = 0.33
+			
+		}
+
+		area_modifier = {
+			local_development_cost = -0.2
+			local_friendly_movement_speed = 0.2
+			
+		}
+
+		country_modifiers = {
+			global_spy_defence = 0.25
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+			
+		}
+	}
+}
+
+#-----------------------------
+
+
+#----------- Baygal Walls -----------
+wonder_wall_18 = {
+	start = 1057
+
+	date = 1284.6.8
+
+	time = {
+		 months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = no
+
+	move_days_per_unit_distance = 2
+
+	starting_tier = 1
+
+	type = monument
+
+	build_trigger = {
+		
+	}
+
+	on_built = {
+		
+	}
+
+	on_destroyed = {
+		
+	}
+
+	can_use_modifiers_trigger = {
+		
+	}
+
+	can_upgrade_trigger = {
+		
+	}
+
+	keep_trigger = {
+		
+	}
+
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+			garrison_size = 0
+			
+		}
+
+		area_modifier = {
+			local_defensiveness = 0
+			local_hostile_attrition = 0
+			
+		}
+
+		country_modifiers = {
+			caravan_power = 0
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		province_modifiers = {
+			garrison_size = 0
+			
+		}
+
+		area_modifier = {
+			local_defensiveness = 0.15
+			local_hostile_attrition = 1
+			
+		}
+
+		country_modifiers = {
+			caravan_power = 0.1
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 240
+		}
+
+		cost_to_upgrade = {
+			factor = 3500
+		}
+
+		province_modifiers = {
+			garrison_size = 0.15
+			
+		}
+
+		area_modifier = {
+			local_defensiveness = 0.2
+			local_hostile_attrition = 1
+			
+		}
+
+		country_modifiers = {
+			caravan_power = 0.2
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+		}
+	}
+
+	tier_3 = {
+		upgrade_time = {
+			months = 480
+		}
+
+		cost_to_upgrade = {
+			factor = 7000
+		}
+
+		province_modifiers = {
+			garrison_size = 0.25
+			
+		}
+
+		area_modifier = {
+			local_defensiveness = 0.25
+			local_hostile_attrition = 2
+			
+		}
+
+		country_modifiers = {
+			caravan_power = 0.3
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+		}
+	}
+}
+
+#-----------------------------
+
+
+#----------- Litomerice University -----------
+wonder_university_16 = {
+	start = 1771
+
+	date = 1239.6.25
+
+	time = {
+		 months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = no
+
+	move_days_per_unit_distance = 2
+
+	starting_tier = 1
+
+	type = monument
+
+	build_trigger = {
+		OR = {
+			 NOT = { OWNER = { has_reform = steppe_horde } } 
+	}
+	}
+
+	on_built = {
+		
+	}
+
+	on_destroyed = {
+		
+	}
+
+	can_use_modifiers_trigger = {
+		OR = {
+			 NOT = { OWNER = { has_reform = steppe_horde } } 
+	}
+	}
+
+	can_upgrade_trigger = {
+		OR = {
+			 NOT = { OWNER = { has_reform = steppe_horde } } 
+	}
+	}
+
+	keep_trigger = {
+		
+	}
+
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			idea_cost = 0
+			innovativeness_gain = 0
+			technology_cost = 0
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			idea_cost = -0.1
+			innovativeness_gain = 0.25
+			technology_cost = -0.05
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 240
+		}
+
+		cost_to_upgrade = {
+			factor = 3500
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			idea_cost = -0.15
+			innovativeness_gain = 0.5
+			technology_cost = -0.1
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+		}
+	}
+
+	tier_3 = {
+		upgrade_time = {
+			months = 480
+		}
+
+		cost_to_upgrade = {
+			factor = 7000
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			idea_cost = -0.2
+			innovativeness_gain = 1
+			technology_cost = -0.1
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+		}
+	}
+}
+
+#-----------------------------
+
+
+#----------- Ladoga Temple -----------
+wonder_temple_pagan_17 = {
+	start = 1961
+
+	date = 1246.3.15
+
+	time = {
+		 months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = no
+
+	move_days_per_unit_distance = 2
+
+	starting_tier = 0
+
+	type = monument
+
+	build_trigger = {
+		OR = {
+			AND = {
+				religion_group = pagan
+				province_is_or_accepts_religion_group = yes
+			}
+		
+	}
+	}
+
+	on_built = {
+		
+	}
+
+	on_destroyed = {
+		
+	}
+
+	can_use_modifiers_trigger = {
+		OR = {
+			AND = {
+				religion_group = pagan
+				province_is_or_accepts_religion_group = yes
+			}
+		
+	}
+	}
+
+	can_upgrade_trigger = {
+		OR = {
+			AND = {
+				religion_group = pagan
+				province_is_or_accepts_religion_group = yes
+			}
+		
+	}
+	}
+
+	keep_trigger = {
+		
+	}
+
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			caravan_power = 0
+			missionaries = 0
+			prestige = 0.1
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			caravan_power = 0.1
+			missionaries = 1
+			prestige = 0.5
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 240
+		}
+
+		cost_to_upgrade = {
+			factor = 3500
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			caravan_power = 0.2
+			missionaries = 1
+			prestige = 1
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+		}
+	}
+
+	tier_3 = {
+		upgrade_time = {
+			months = 480
+		}
+
+		cost_to_upgrade = {
+			factor = 7000
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			caravan_power = 0.3
+			missionaries = 1
+			prestige = 1
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+		}
+	}
+}
+
+#-----------------------------
+
+
+#----------- Glorious Statue in Sacz -----------
+wonder_statue_ruler_12 = {
+	start = 2959
+
+	date = 1140.12.19
+
+	time = {
+		 months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = yes
+
+	move_days_per_unit_distance = 2
+
+	starting_tier = 3
+
+	type = monument
+
+	build_trigger = {
+		
+AND = {
+				culture = polish
+				has_owner_culture = yes
+			}
+		
+	}
+
+	on_built = {
+		
+	}
+
+	on_destroyed = {
+		
+	}
+
+	can_use_modifiers_trigger = {
+		
+AND = {
+				culture = polish
+				has_owner_culture = yes
+			}
+		
+	}
+
+	can_upgrade_trigger = {
+		
+AND = {
+				culture = polish
+				has_owner_culture = yes
+			}
+		
+	}
+
+	keep_trigger = {
+		
+	}
+
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			local_development_cost = 0
+			local_unrest = 0
+			
+		}
+
+		country_modifiers = {
+			caravan_power = 0
+			prestige = 0
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+			
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			local_development_cost = -0.1
+			local_unrest = -0.5
+			
+		}
+
+		country_modifiers = {
+			caravan_power = 0.1
+			prestige = 0.5
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+			
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 240
+		}
+
+		cost_to_upgrade = {
+			factor = 3500
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			local_development_cost = -0.15
+			local_unrest = -1
+			
+		}
+
+		country_modifiers = {
+			caravan_power = 0.2
+			prestige = 1
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+			
+		}
+	}
+
+	tier_3 = {
+		upgrade_time = {
+			months = 480
+		}
+
+		cost_to_upgrade = {
+			factor = 7000
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			local_development_cost = -0.2
+			local_unrest = -2
+			
+		}
+
+		country_modifiers = {
+			caravan_power = 0.3
+			prestige = 1
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+			
+		}
+	}
+}
+
+#-----------------------------
+
+
+#----------- Glorious Mausoleum of Spoleto -----------
+wonder_mausoleum_10 = {
+	start = 4731
+
+	date = 1107.7.2
+
+	time = {
+		 months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = no
+
+	move_days_per_unit_distance = 2
+
+	starting_tier = 3
+
+	type = monument
+
+	build_trigger = {
+		
+AND = {
+				religion = catholic
+				has_owner_religion = yes
+			}
+		
+	}
+
+	on_built = {
+		
+	}
+
+	on_destroyed = {
+		
+	}
+
+	can_use_modifiers_trigger = {
+		
+AND = {
+				religion = catholic
+				has_owner_religion = yes
+			}
+		
+	}
+
+	can_upgrade_trigger = {
+		
+AND = {
+				religion = catholic
+				has_owner_religion = yes
+			}
+		
+	}
+
+	keep_trigger = {
+		
+	}
+
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			garrison_growth = 0
+			
+		}
+
+		country_modifiers = {
+			devotion = 0
+			discipline = 0
+			horde_unity = 0
+			legitimacy = 0
+			meritocracy = 0
+			prestige_decay = 0
+			republican_tradition = 0
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+			
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			garrison_growth = 0.1
+			
+		}
+
+		country_modifiers = {
+			devotion = 0.5
+			discipline = 0.025
+			horde_unity = 0.5
+			legitimacy = 0.5
+			meritocracy = 0.25
+			prestige_decay = -0.005
+			republican_tradition = 0.25
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+			
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 240
+		}
+
+		cost_to_upgrade = {
+			factor = 3500
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			garrison_growth = 0.2
+			
+		}
+
+		country_modifiers = {
+			devotion = 1
+			discipline = 0.05
+			horde_unity = 1
+			legitimacy = 1
+			meritocracy = 0.5
+			prestige_decay = -0.0075
+			republican_tradition = 0.5
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+			
+		}
+	}
+
+	tier_3 = {
+		upgrade_time = {
+			months = 480
+		}
+
+		cost_to_upgrade = {
+			factor = 7000
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			garrison_growth = 0.33
+			
+		}
+
+		country_modifiers = {
+			devotion = 1
+			discipline = 0.05
+			horde_unity = 1
+			legitimacy = 1
+			meritocracy = 0.5
+			prestige_decay = -0.01
+			republican_tradition = 0.5
+			
+		}
+
+		on_upgraded = {
+			
+			
+			
+			
+			
+		}
+	}
+}
+
+#-----------------------------
+

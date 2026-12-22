@@ -1,0 +1,135 @@
+ck2_converter_generated = yes
+graphical_culture = muslimgfx
+color = { 158 164 225 }
+historical_idea_groups = {
+	religious_ideas
+	offensive_ideas
+	trade_ideas
+	quantity_ideas
+	defensive_ideas
+	economic_ideas
+	diplomatic_ideas
+	spy_ideas
+}
+historical_units = {
+	indian_archers
+	indian_arquebusier
+	indian_footsoldier
+	indian_rifle
+	sikh_hit_and_run
+	tipu_sultan_rocket
+}
+monarch_names = {
+	"Abdul-Gafur #0" = 0
+	"Abdul-Jaleel #0" = 0
+	"Abu-Bakr #0" = 0
+	"Achyutadeva #1" = 10
+	"Adikavi #2" = 10
+	"Adila #0" = -1
+	"Ahavamalla #0" = 0
+	"Akin #1" = 10
+	"Akkadevi #1" = -1
+	"Alim #1" = 10
+	"Allat #2" = 10
+	"Anekonda #1" = 10
+	"Ariñcaya #0" = 0
+	"Asiya #0" = -1
+	"Ayanna #1" = 10
+	"Azam #0" = 0
+	"Bhaadar #1" = 10
+	"Bijjabbe #0" = -1
+	"Bijjama #0" = 0
+	"Burhanaddin #1" = 10
+	"Ceyyacôlam #0" = -1
+	"Dhruva #1" = 10
+	"Ertekin #1" = 10
+	"Fadl #0" = 0
+	"Faruk #1" = 10
+	"Gangambika #0" = -1
+	"Habiba #0" = -1
+	"Hafiz #0" = 0
+	"Hakka #1" = 10
+	"Halil #0" = 0
+	"Hammira #2" = 10
+	"Husam #0" = 0
+	"Isa #0" = 0
+	"Jayasimha #1" = 10
+	"Kalkurna #1" = 10
+	"Khaireddin #0" = 0
+	"Khalil #0" = 0
+	"Mahipala #2" = 10
+	"Mansur #1" = 10
+	"Mattat #1" = 10
+	"Mirza #1" = 10
+	"Mukhtar #1" = 10
+	"Muslihiddin #1" = 10
+	"Najib #0" = 0
+	"Narasanayaka #1" = 10
+	"Parand #0" = -1
+	"Parween #0" = -1
+	"Paywand #0" = -1
+	"Pertal #0" = -1
+	"Ramadan #1" = 10
+	"Sa'daddin #1" = 10
+	"Sadiq #0" = 0
+	"Saghar #0" = -1
+	"Sahba #0" = -1
+	"Shahrbano #0" = -1
+	"Shaiban #0" = 0
+	"Shamir #0" = 0
+	"Shararah #0" = -1
+	"Shogofa #0" = -1
+	"Sholah #0" = -1
+	"Shujah #0" = 0
+	"Sindhuraja #1" = 10
+	"Singhana #1" = 10
+	"Singhraja #1" = 10
+	"Souzan #0" = -1
+	"Sthamba #4" = 10
+	"Sulayman #0" = 0
+	"Taliba #0" = -1
+	"Thirumalambike #0" = -1
+	"Tunaiyiruntâlcâni #1" = -1
+	"Vijayaditya #1" = 10
+	"Yachama #1" = 10
+	"Yujing #0" = -1
+	"Zeyd #0" = 0
+}
+leader_names = {
+	"Ambadeva"
+	"Damerla"
+	"Gannaiah"
+	"Gona"
+	"Jannigadeva"
+	"Malraju"
+	"Meka"
+	"Racha"
+	"Suryavamsa"
+	"Tripurar"
+	"Velugoti"
+}
+ship_names = {
+	"Anantavarman"
+	"Bishnupriya"
+	"Devarakonda"
+	"Godavari"
+	"Hidimba"
+	"Kataya"
+	"Konark"
+	"Krishnapriya"
+	"Kumar"
+	"Lakshmi"
+	"Masulipatnam"
+	"Naga"
+	"Paradeep"
+	"Parvati"
+	"Rachakonda"
+	"Radha"
+	"Rahu"
+	"Rajahmundry"
+	"Rakshasa"
+	"Sarasvati"
+	"Satapada"
+	"Vizianagaram"
+	"Warangal"
+}

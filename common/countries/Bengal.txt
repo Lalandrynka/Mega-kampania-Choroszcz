@@ -1,0 +1,147 @@
+ck2_converter_generated = yes
+graphical_culture = indiangfx
+color = { 36 109 194 }
+revolutionary_colors = { 9 5 9 }
+historical_idea_groups = {
+	trade_ideas
+	maritime_ideas
+	humanist_ideas
+	quantity_ideas
+	economic_ideas
+	defensive_ideas
+	diplomatic_ideas
+	quality_ideas
+}
+historical_units = {
+	bhonsle_cavalry
+	indian_arquebusier
+	indian_elephant
+	indian_footsoldier
+	indian_rifle
+	mughal_mansabdar
+	mughal_musketeer
+	rajput_hill_fighters
+	rajput_musketeer
+	sikh_hit_and_run
+	tipu_sultan_rocket
+}
+monarch_names = {
+	"Acharya #5" = 10
+	"Ajit #0" = 0
+	"Ajmal #2" = 10
+	"Akal #1" = -1
+	"Anangpal #0" = 0
+	"Bhagabhadra #0" = 0
+	"Bhumpala #0" = 0
+	"Chandanaraja #1" = 10
+	"Dambarisimha #0" = 0
+	"Dattadevi #0" = -1
+	"Dehanagadevi #0" = -1
+	"Desaladevi #0" = -1
+	"Dhangadeva #0" = 0
+	"Dhruvadevi #0" = -1
+	"Gurdita #0" = 0
+	"Hemavati #0" = -1
+	"Is'mail #0" = 0
+	"Jagatpala #0" = 0
+	"Jalil #0" = 0
+	"Jodhabai #0" = -1
+	"Kalkurna #0" = 0
+	"Kanhadadeva #0" = 0
+	"Kanwar #2" = -1
+	"Khetrapala #0" = 0
+	"Kiratpal #0" = 0
+	"Kumaradevi #0" = -1
+	"Lachmi #1" = -1
+	"Ladahachandra #0" = 0
+	"Lunavarman #2" = 10
+	"Maharani #0" = -1
+	"Mahendrapal #0" = 0
+	"Mahendrapala #1" = 10
+	"Nagapala #0" = 0
+	"Narpal #0" = 0
+	"Nattadevi #1" = -1
+	"Padam-Singh #1" = 10
+	"Padmini #0" = -1
+	"Rudaladevi #1" = -1
+	"Samyukta #1" = -1
+	"Sanyukta #0" = -1
+	"Sidhawa #0" = -1
+	"Somalladevi #0" = -1
+	"Suhava #0" = -1
+	"Sukhinpala #0" = 0
+	"Sulakhni #0" = -1
+	"Sundari #0" = -1
+	"Tejapala #1" = 10
+	"Tejasimha #1" = 10
+	"Vahadiasimha #0" = 0
+	"Vajradeva #0" = 0
+	"Varshapala #0" = 0
+	"Vijayasakti #0" = 0
+}
+leader_names = {
+	"Azad"
+	"Bose"
+	"Chodhury"
+	"Das"
+	"Debshikdar"
+	"Ganesha"
+	"Ganguly"
+	"Ghosh"
+	"Karani"
+	"Khan"
+	"Majumdar"
+	"Mukerjhee"
+	"Pal"
+	"Roy"
+	"Saraswoti"
+	"Sarkar"
+	"Sen"
+	"Shahi"
+	"Shaikh"
+	"Suri"
+	"Thakur"
+	"Waddedar"
+	"Zamindar"
+	"ad-Daula"
+}
+ship_names = {
+	"Abu Bakr"
+	"Ali Khan"
+	"Bhagirathi"
+	"Brahmaputra"
+	"Chingri Mach"
+	"Chittagong"
+	"Durbar"
+	"Durdasha"
+	"Fatima"
+	"Ganga"
+	"Hilsa Mach"
+	"Hooghly"
+	"Ilish Mach"
+	"Jalangi"
+	"Jasmine"
+	"Kali Meghana"
+	"Kali Nauk"
+	"Kolkata"
+	"Lal Nauk"
+	"Machli"
+	"Malda"
+	"Meghna"
+	"Mongla"
+	"Murshidabad"
+	"Nauk-i-Islam"
+	"Nawaber Nauk"
+	"Nil Nauk"
+	"Nil Sagor"
+	"Osman"
+	"Padma"
+	"Rui Mach"
+	"Sagorer Bahini"
+	"Shaheed"
+	"Sheikher Nauk"
+	"Sonar Bangladesh"
+	"Sunderboner Bahini"
+	"Sunderboner Nauk"
+	"Tasleema"
+}
