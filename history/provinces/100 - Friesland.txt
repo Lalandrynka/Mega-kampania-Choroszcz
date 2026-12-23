@@ -5,6 +5,7 @@ is_city = yes
 culture = frankish
 religion = catholic
 trade_goods = livestock
+hre = yes
 base_tax = 6
 base_production = 3
 base_manpower = 4

@@ -1,5 +1,5 @@
-owner = BUR
-controller = BUR
+owner = CHP
+controller = CHP
 capital = "Troyes"
 is_city = yes
 culture = italian
@@ -9,7 +9,7 @@ hre = yes
 base_tax = 5
 base_production = 5
 base_manpower = 5
-add_core = BUR
+add_core = CHP
 add_core = ITA
 discovered_by = MGE
 discovered_by = chinese

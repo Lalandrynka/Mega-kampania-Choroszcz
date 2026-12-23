@@ -3,7 +3,7 @@ controller = FKN
 capital = "Leipzig"
 is_city = yes
 culture = saxon
-religion = slavic_pagan_reformed
+religion = lollard
 trade_goods = wool
 base_tax = 4
 base_production = 5
@@ -20,6 +20,5 @@ discovered_by = nomad_group
 discovered_by = ottoman
 discovered_by = sub_saharan
 discovered_by = western
-latent_trade_goods = {
-	coal
-}
+hre = yes
+latent_trade_goods = { coal }

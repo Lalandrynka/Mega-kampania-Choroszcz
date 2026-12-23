@@ -1,15 +1,14 @@
-
 owner = HES
 controller = HES
 capital = "Marburg"
 is_city = yes
 culture = hessian
-religion = iconoclast
+religion =lollard
 trade_goods = wool
+hre = yes
 base_tax = 7
 base_production = 3
 base_manpower = 4
-add_core = BOH
 add_core = HES
 discovered_by = MGE
 discovered_by = chinese

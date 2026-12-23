@@ -5,6 +5,7 @@ is_city = yes
 culture = italian
 religion = fraticelli
 trade_goods = cloth
+hre = yes
 base_tax = 5
 base_production = 7
 base_manpower = 5

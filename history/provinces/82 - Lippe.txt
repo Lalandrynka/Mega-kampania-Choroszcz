@@ -3,12 +3,11 @@ controller = WES
 capital = "Arnsberg"
 is_city = yes
 culture = hannoverian
-religion = iconoclast
+religion = lollard
 trade_goods = wool
 base_tax = 7
 base_production = 3
 base_manpower = 4
-add_core = BOH
 add_core = WES
 discovered_by = MGE
 discovered_by = chinese
@@ -20,6 +19,5 @@ discovered_by = nomad_group
 discovered_by = ottoman
 discovered_by = sub_saharan
 discovered_by = western
-latent_trade_goods = {
-	coal
-}
+hre = yes
+latent_trade_goods = { coal }

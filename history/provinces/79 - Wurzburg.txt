@@ -1,9 +1,9 @@
 owner = HES
 controller = HES
-capital = "W�rzburg"
+capital = "W???rzburg"
 is_city = yes
 culture = severian
-religion = slavic_pagan_reformed
+religion = lollard
 trade_goods = wine
 base_tax = 6
 base_production = 3
@@ -20,3 +20,4 @@ discovered_by = nomad_group
 discovered_by = ottoman
 discovered_by = sub_saharan
 discovered_by = western
+hre = yes

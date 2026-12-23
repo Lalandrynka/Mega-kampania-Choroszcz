@@ -1,6 +1,6 @@
 owner = Z22
 controller = Z22
-capital = "N�rnberg"
+capital = "N???rnberg"
 is_city = yes
 culture = franconian
 religion = lollard
@@ -22,3 +22,4 @@ discovered_by = nomad_group
 discovered_by = ottoman
 discovered_by = sub_saharan
 discovered_by = western
+hre = yes

@@ -1,9 +1,9 @@
 owner = DAN
 controller = DAN
-capital = "L�beck"
+capital = "L???beck"
 is_city = yes
 culture = pommeranian
-religion = slavic_pagan_reformed
+religion = waldensian
 trade_goods = naval_supplies
 fort_15th = yes
 base_tax = 4

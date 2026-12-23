@@ -1,5 +1,5 @@
-owner = DAU
-controller = DAU
+owner = BUR
+controller = BUR
 capital = "Roermond"
 is_city = yes
 culture = italian
@@ -9,7 +9,7 @@ hre = yes
 base_tax = 6
 base_production = 3
 base_manpower = 4
-add_core = DAU
+add_core = BUR
 add_core = ITA
 discovered_by = MGE
 discovered_by = chinese
