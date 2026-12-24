@@ -6,6 +6,7 @@ religion = lollard
 primary_culture = italian
 capital = 184
 add_accepted_culture = cosmopolitan_french
+elector = yes
 1444.11.11= {
 	monarch = {
 		name = "Ambrogio II"

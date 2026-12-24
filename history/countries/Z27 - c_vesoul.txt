@@ -6,7 +6,6 @@ religion = fraticelli
 primary_culture = italian
 capital = 193
 fixed_capital = 193
-elector = yes
 1444.11.11= {
 	monarch = {
 		name = "Annibale"

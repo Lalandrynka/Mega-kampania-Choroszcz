@@ -1,5 +1,5 @@
-owner = SAV
-controller = SAV
+owner = KOL
+controller = KOL
 capital = "Koblenz"
 is_city = yes
 culture = hessian

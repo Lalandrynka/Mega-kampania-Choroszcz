@@ -1,5 +1,5 @@
-owner = AUV
-controller = AUV
+owner = Z27
+controller = Z27
 capital = "Charolles"
 is_city = yes
 culture = italian
@@ -9,7 +9,7 @@ hre = yes
 base_tax = 5
 base_production = 5
 base_manpower = 5
-add_core = AUV
+add_core = Z27
 add_core = ITA
 add_permanent_claim = BUR
 discovered_by = MGE

@@ -1,5 +1,5 @@
-owner = Z09
-controller = Z09
+owner = Z27
+controller = Z27
 capital = "Dijon"
 is_city = yes
 culture = italian
@@ -12,7 +12,7 @@ base_manpower = 5
 extra_cost = 16
 center_of_trade = 2
 add_core = ITA
-add_core = Z09
+add_core = Z27
 add_permanent_claim = BUR
 discovered_by = MGE
 discovered_by = chinese

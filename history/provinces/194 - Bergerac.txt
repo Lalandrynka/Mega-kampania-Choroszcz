@@ -1,5 +1,5 @@
-owner = GUY
-controller = GUY
+owner = BER
+controller = BER
 capital = "Bergerac"
 is_city = yes
 culture = aquitaine
@@ -9,7 +9,8 @@ hre = yes
 base_tax = 4
 base_production = 5
 base_manpower = 2
-add_core = GUY
+add_core = BER
+add_permanent_claim = GUY
 discovered_by = MGE
 discovered_by = chinese
 discovered_by = east_african

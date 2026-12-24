@@ -1,5 +1,5 @@
-owner = Z16
-controller = Z16
+owner = GEN
+controller = GEN
 capital = "Nice"
 is_city = yes
 culture = ligurian
@@ -10,7 +10,7 @@ hre = yes
 base_tax = 5
 base_production = 7
 base_manpower = 3
-add_core = Z16
+add_core = GEN
 discovered_by = MGE
 discovered_by = chinese
 discovered_by = east_african

@@ -1,5 +1,5 @@
-owner = MLO
-controller = MLO
+owner = SAV
+controller = SAV
 capital = "Saluzzo"
 is_city = yes
 culture = piedmontese
@@ -9,7 +9,7 @@ hre = yes
 base_tax = 4
 base_production = 3
 base_manpower = 2
-add_core = MLO
+add_core = SAV
 discovered_by = MGE
 discovered_by = chinese
 discovered_by = east_african
